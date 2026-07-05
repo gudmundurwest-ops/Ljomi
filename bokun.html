@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section style="padding: 140px 40px 60px; text-align: center;">
+  <div style="max-width: 640px; margin: 0 auto;">
+    <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(167,141,122,0.12); border-radius: 100px; margin-bottom: 28px;">
+      <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A;"></div>
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Bóka ráðgjöf</span>
+    </div>
+    <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 20px;">Bókaðu þína <span style="color: #A78D7A;">ráðgjöf</span></h1>
+    <p style="font-size: 17px; line-height: 1.7; color: rgba(47,47,47,0.55); text-wrap: pretty;">Hafðu samband til að bóka tíma. Við svörum eins fljótt og auðið er.</p>
+  </div>
+</section>
+
+<!-- CONTACT INFO -->
+<section style="padding: 20px 40px 60px;">
+  <div style="max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+    <!-- Email -->
+    <a href="mailto:ljomibokun@gmail.com" style="background: white; border-radius: 18px; padding: 28px 32px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; align-items: center; gap: 20px; text-decoration: none; transition: all 0.3s ease;" style-hover="transform: translateY(-3px); box-shadow: 0 8px 28px rgba(0,0,0,0.08)">
+      <div style="width: 56px; height: 56px; border-radius: 50%; background: rgba(167,141,122,0.12); display: flex; align-items: center; justify-content: center; flex: none;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="#A78D7A" stroke-width="1.5"></rect><path d="M3 7l9 6 9-6" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </div>
+      <div>
+        <div style="font-size: 12px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: rgba(47,47,47,0.4); margin-bottom: 6px;">Tölvupóstur</div>
+        <div style="font-size: 18px; font-weight: 500; color: #2F2F2F;">ljomibokun@gmail.com</div>
+      </div>
+    </a>
+    <!-- Phone -->
+    <a href="tel:+3547875949" style="background: white; border-radius: 18px; padding: 28px 32px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; align-items: center; gap: 20px; text-decoration: none; transition: all 0.3s ease;" style-hover="transform: translateY(-3px); box-shadow: 0 8px 28px rgba(0,0,0,0.08)">
+      <div style="width: 56px; height: 56px; border-radius: 50%; background: rgba(168,181,162,0.15); display: flex; align-items: center; justify-content: center; flex: none;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </div>
+      <div>
+        <div style="font-size: 12px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: rgba(47,47,47,0.4); margin-bottom: 6px;">Sími</div>
+        <div style="font-size: 18px; font-weight: 500; color: #2F2F2F;">787-5949</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ÞJÓNUSTUR -->
+<section style="padding: 40px 40px 80px;">
+  <div style="max-width: 900px; margin: 0 auto;">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 500; color: #2F2F2F; text-align: center; margin-bottom: 40px;">Þjónustur okkar</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+
+      <!-- Ljómi Heild -->
+      <div style="background: #2F2F2F; border-radius: 18px; padding: 32px; position: relative;">
+        <div style="position: absolute; top: 14px; right: 14px; padding: 5px 12px; background: rgba(167,141,122,0.3); border-radius: 100px; font-size: 10px; font-weight: 600; color: #DDD0C4; letter-spacing: 0.5px;">Vinsælast</div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(167,141,122,0.25); display: flex; align-items: center; justify-content: center;">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M10 7v3l2 2" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 500; color: white;">Ljómi Ynging – Hrukkumeðferð</h3>
+            <span style="font-size: 12px; color: rgba(255,255,255,0.4);">60 mínútur</span>
+          </div>
+        </div>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(255,255,255,0.55); margin-bottom: 16px;">Ítarleg einstaklingsráðgjöf þar sem farið er yfir húðheilsu, öldrun húðar, fyrirbyggjandi yngingu, hrukkur, næringu, svefn, streitu og lífsstíl.</p>
+        <div style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 600; color: white;">34.900 kr.</div>
+      </div>
+      <!-- Eftirfylgd -->
+      <div style="background: white; border-radius: 18px; padding: 32px; box-shadow: 0 2px 12px rgba(0,0,0,0.04);">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 10l2 2 4-4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="10" cy="10" r="7" stroke="#A8B5A2" stroke-width="1.5"></circle></svg>
+          </div>
+          <div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 500; color: #2F2F2F;">Eftirfylgd</h3>
+            <span style="font-size: 12px; color: rgba(47,47,47,0.4);">30 mínútur</span>
+          </div>
+        </div>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55); margin-bottom: 16px;">Eftirfylgd er ætluð þeim sem hafa áður komið í Ljómi Ynging ráðgjöf. Mælt er með bókun um 10 dögum eftir Ljómi Ynging.</p>
+        <div style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 600; color: #2F2F2F;">7.900 kr.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section style="padding: 0 40px 80px;">
+  <div style="max-width: 560px; margin: 0 auto; text-align: center;">
+    <p style="font-size: 13px; color: rgba(47,47,47,0.4); line-height: 1.7;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar. Leitaðu alltaf til heilbrigðisstarfsfólks ef þú hefur áhyggjur af heilsu þinni.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

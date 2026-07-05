@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO IMAGE PLACEHOLDER -->
+<section style="padding: 100px 0 0; position: relative; overflow: hidden;">
+  <div style="max-width: 1200px; margin: 0 auto; border-radius: 20px; overflow: hidden;">
+    <img src="uploads/pasted-1783191846781-0.png" style="width: 100%; display: block; object-fit: cover;" alt="Yngra útlit og vellíðan">
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<article style="padding: 60px 40px 80px;">
+  <div style="max-width: 720px; margin: 0 auto;">
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 48px;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(167,141,122,0.12); border-radius: 100px; margin-bottom: 24px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A;"></div>
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Ynging og útlit</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 20px; text-wrap: balance;">Yngra útlit og vellíðan: <span style="color: #A78D7A;">Þegar útlit og líðan fara saman</span></h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">4. júlí 2026 · 8 mín lestur</p>
+    </div>
+
+    <!-- Intro -->
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 24px; text-wrap: pretty;">Í áratugi var litið á snyrtimeðferðir sem lúxus eða tískufyrirbæri. Í dag er viðhorfið að breytast. Sífellt fleiri líta á húðheilsu, fyrirbyggjandi öldrun og faglega snyrtimeðferð sem hluta af sjálfsumhyggju og heilbrigðum lífsstíl.</p>
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 48px; text-wrap: pretty;">Á sama tíma hafa orðið miklar framfarir í læknisfræðilegum snyrtimeðferðum. Markmiðið er í auknum mæli að viðhalda náttúrulegu útliti, draga úr sýnilegum öldrunareinkennum og hjálpa fólki að líða vel í eigin skinni – fremur en að breyta því í aðra manneskju.</p>
+
+    <!-- Sjálfstraust -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Sjálfstraust og sjálfsmynd</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Sjálfstraust byggist á mörgu, en útlit getur verið einn af þeim þáttum sem hafa áhrif á hvernig einstaklingur upplifir sjálfan sig.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Rannsóknir benda til að fólk sem velur snyrtimeðferðir af eigin vilja og með raunhæfar væntingar geti upplifað:</p>
+    <div style="background: white; border-radius: 16px; padding: 24px 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Aukið sjálfstraust</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Meiri ánægju með eigið útlit</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Jákvæðari sjálfsmynd</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Aukna félagslega vellíðan</span>
+        </div>
+      </div>
+    </div>
+    <div style="padding: 14px 20px; background: rgba(168,181,162,0.1); border-radius: 12px; border-left: 3px solid #A8B5A2; margin-bottom: 48px;">
+      <p style="font-size: 14px; color: rgba(47,47,47,0.6); font-style: italic;">Þetta þýðir ekki að snyrtimeðferðir leysi undirliggjandi andleg vandamál, heldur að þær geti verið hluti af heildrænni sjálfsumhyggju fyrir suma einstaklinga.</p>
+    </div>
+
+    <!-- Samfélagið -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hvernig samfélagið bregst við útliti</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Fjölmargar rannsóknir í sálfræði hafa sýnt að fyrstu kynni mótast að hluta af útliti. Þó það sé ekki alltaf sanngjarnt virðist fólk sem lítur út fyrir að vera hvílt, heilbrigt og orkumikið oft fá jákvæðari fyrstu viðbrögð.</p>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
+      <div style="background: white; border-radius: 14px; padding: 18px 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); font-size: 14px; color: rgba(47,47,47,0.6);">Félagsleg samskipti</div>
+      <div style="background: white; border-radius: 14px; padding: 18px 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); font-size: 14px; color: rgba(47,47,47,0.6);">Starfsviðtöl</div>
+      <div style="background: white; border-radius: 14px; padding: 18px 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); font-size: 14px; color: rgba(47,47,47,0.6);">Þjónustustörf</div>
+      <div style="background: white; border-radius: 14px; padding: 18px 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); font-size: 14px; color: rgba(47,47,47,0.6);">Leiðtogahlutverk</div>
+    </div>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px;">Þetta snýst síður um að vera „fullkominn" og frekar um að líta út fyrir að vera heilbrigður, hvíldur og orkumikill.</p>
+
+    <!-- Ynging er orðin náttúrulegri -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Ynging er orðin náttúrulegri</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Á síðustu árum hafa orðið miklar framfarir í fagurfræðilegri læknisfræði. Áherslan hefur færst frá því að „frysta" andlitið yfir í að:</p>
+    <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 48px;">
+      <div style="display: flex; gap: 14px; align-items: center; background: white; border-radius: 14px; padding: 18px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l3 3 5-5" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; color: rgba(47,47,47,0.65);">Viðhalda náttúrulegum svipbrigðum</p>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: center; background: white; border-radius: 14px; padding: 18px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l3 3 5-5" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; color: rgba(47,47,47,0.65);">Mýkja hrukkur frekar en að fjarlægja þær</p>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: center; background: white; border-radius: 14px; padding: 18px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l3 3 5-5" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; color: rgba(47,47,47,0.65);">Bæta húðgæði og örva eigin kollagenframleiðslu</p>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: center; background: white; border-radius: 14px; padding: 18px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l3 3 5-5" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; color: rgba(47,47,47,0.65);">Ná náttúrulegri og ferskri ásýnd</p>
+      </div>
+    </div>
+
+    <!-- Botox -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Botox – meira en hrukkumeðferð</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Botox (botulinum toxin A) er ein mest rannsakaða fagurfræðilega meðferð heims. Þegar meðferð er framkvæmd af sérþjálfuðu heilbrigðisstarfsfólki getur hún verið örugg og árangursrík leið til að mýkja sviphrukkur, viðhalda fersku yfirbragði og styðja við náttúrulega öldrun húðarinnar.</p>
+    <div style="background: white; border-radius: 18px; padding: 32px 36px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 14px;">Meðferðin getur meðal annars</span>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Mýkt sviphrukkur</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Gefið andlitinu hvíldara yfirbragð</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Komið í veg fyrir að djúpar hrukkur myndist</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Viðhaldið náttúrulegra útliti ef hún er notuð hóflega</span>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Lífsstíll -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Lífsstíll skiptir mestu máli</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Engin snyrtimeðferð getur komið í stað heilbrigðs lífsstíls. Fallegt og heilbrigt útlit byggist fyrst og fremst á:</p>
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 48px;">
+      <div style="background: white; border-radius: 14px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); text-align: center;">
+        <div style="width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12V8l4-3 4 3v4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <span style="font-size: 13px; color: rgba(47,47,47,0.6);">Regluleg hreyfing</span>
+      </div>
+      <div style="background: white; border-radius: 14px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); text-align: center;">
+        <div style="width: 36px; height: 36px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12a6 6 0 018-8" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <span style="font-size: 13px; color: rgba(47,47,47,0.6);">Góður svefn</span>
+      </div>
+      <div style="background: white; border-radius: 14px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); text-align: center;">
+        <div style="width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12l4-8 2 8M7 8h4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <span style="font-size: 13px; color: rgba(47,47,47,0.6);">Næringarríkt mataræði</span>
+      </div>
+      <div style="background: white; border-radius: 14px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); text-align: center;">
+        <div style="width: 36px; height: 36px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M8 6v2l1.5 1.5" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <span style="font-size: 13px; color: rgba(47,47,47,0.6);">Streitustjórnun</span>
+      </div>
+      <div style="background: white; border-radius: 14px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); text-align: center;">
+        <div style="width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" stroke="#A8B5A2" stroke-width="1.5"></circle><path d="M8 2v2M8 12v2M2 8h2M12 8h2" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <span style="font-size: 13px; color: rgba(47,47,47,0.6);">Sólarvörn</span>
+      </div>
+      <div style="background: white; border-radius: 14px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); text-align: center;">
+        <div style="width: 36px; height: 36px; border-radius: 50%; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5 11l3-3 3 3M8 8V4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <span style="font-size: 13px; color: rgba(47,47,47,0.6);">Góð húðumhirða</span>
+      </div>
+    </div>
+
+    <!-- Framtíð -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Framtíð yngingar</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Þróunin í fagurfræðilegri læknisfræði stefnir í auknum mæli að því að vinna með náttúrulega öldrun frekar en gegn henni. Nýjar meðferðir beinast meðal annars að:</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;">
+      <span style="padding: 8px 18px; background: white; border-radius: 100px; font-size: 14px; color: rgba(47,47,47,0.6); box-shadow: 0 2px 8px rgba(0,0,0,0.03);">Örvun kollagens</span>
+      <span style="padding: 8px 18px; background: white; border-radius: 100px; font-size: 14px; color: rgba(47,47,47,0.6); box-shadow: 0 2px 8px rgba(0,0,0,0.03);">Endurnýjun húðar</span>
+      <span style="padding: 8px 18px; background: white; border-radius: 100px; font-size: 14px; color: rgba(47,47,47,0.6); box-shadow: 0 2px 8px rgba(0,0,0,0.03);">Bætt húðáferð</span>
+      <span style="padding: 8px 18px; background: white; border-radius: 100px; font-size: 14px; color: rgba(47,47,47,0.6); box-shadow: 0 2px 8px rgba(0,0,0,0.03);">Einstaklingsmiðuð meðferð</span>
+      <span style="padding: 8px 18px; background: white; border-radius: 100px; font-size: 14px; color: rgba(47,47,47,0.6); box-shadow: 0 2px 8px rgba(0,0,0,0.03);">Samþætting húðheilsu og lífsstíls</span>
+    </div>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px;">Þessi þróun endurspeglar breytt viðhorf þar sem markmiðið er ekki að líta út eins og tvítugur einstaklingur, heldur að eldast á heilbrigðan hátt og viðhalda fersku og náttúrulegu útliti.</p>
+
+    <!-- Callout -->
+    <div style="background: linear-gradient(135deg, #A78D7A, #967c6a); border-radius: 20px; padding: 44px 48px; text-align: center; margin-bottom: 48px;">
+      <p style="font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.8); text-wrap: pretty;">Yngra útlit er ekki markmið í sjálfu sér og skilgreinir ekki virði einstaklings. Hins vegar getur það skipt máli fyrir suma hvernig þeir upplifa eigið útlit. Þegar snyrtimeðferðir eru valdar af upplýstu vali, framkvæmdar af hæfu heilbrigðisstarfsfólki og sameinaðar heilbrigðum lífsstíl geta þær verið hluti af sjálfsumhyggju og stuðlað að auknu sjálfstrausti og vellíðan.</p>
+    </div>
+
+    <div style="background: rgba(221,208,196,0.2); border-radius: 16px; padding: 28px 32px; text-align: center; margin-bottom: 48px;">
+      <p style="font-family: 'Playfair Display', serif; font-size: 18px; font-style: italic; font-weight: 500; color: #2F2F2F; line-height: 1.6;">Það mikilvægasta er ekki að líta út eins og einhver annar – heldur að líða vel þegar þú horfir í spegilinn.</p>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align: center;">
+      <p style="font-size: 16px; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Viltu persónulega ráðgjöf um húðumhirðu og vellíðan?</p>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+        Bóka ráðgjöf
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+    <p style="font-size: 11px; color: rgba(255,255,255,0.2); margin-top: 8px;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

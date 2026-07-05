@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<article style="padding: 140px 40px 100px;">
+  <div style="max-width: 680px; margin: 0 auto;">
+
+    <!-- Header -->
+    <div style="margin-bottom: 48px;">
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 42px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 16px;">Persónuvernd</h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">Síðast uppfært: 4. júlí 2026</p>
+    </div>
+
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px; text-wrap: pretty;">Hjá Ljóma – Húð og heilsa virðum við friðhelgi einkalífs þíns og leggjum áherslu á að meðhöndla persónuupplýsingar af ábyrgð og í samræmi við gildandi persónuverndarlög.</p>
+
+    <!-- Hvaða upplýsingum -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hvaða upplýsingum söfnum við?</h2>
+    <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 40px;">
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A8B5A2; flex: none; margin-top: 8px;"></div>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Við söfnum eingöngu netfangi þínu þegar þú hefur samband við okkur eða óskar eftir að fá svör við fyrirspurnum.</p>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A8B5A2; flex: none; margin-top: 8px;"></div>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Við biðjum ekki um aðrar persónuupplýsingar nema þú veljir sjálf(ur) að veita þær í samskiptum við okkur.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hvernig notum við -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hvernig notum við netfangið?</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Netfangið er eingöngu notað til að:</p>
+    <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 16px;">
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Svara fyrirspurnum</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">Eiga samskipti vegna ráðgjafar eða þjónustu sem þú hefur óskað eftir</span>
+        </div>
+      </div>
+    </div>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Við notum netfangið ekki í markaðssetningu nema þú hafir veitt sérstakt samþykki fyrir því.</p>
+
+    <!-- Deilum við -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Deilum við upplýsingum?</h2>
+    <div style="background: rgba(168,181,162,0.1); border-radius: 16px; padding: 24px 28px; border-left: 4px solid #A8B5A2; margin-bottom: 40px;">
+      <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); font-weight: 500;">Nei. Við seljum ekki, leigjum ekki út eða afhendum netfang þitt þriðja aðila nema okkur sé skylt samkvæmt lögum.</p>
+    </div>
+
+    <!-- Hversu lengi -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hversu lengi geymum við upplýsingarnar?</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Við geymum netfangið aðeins eins lengi og nauðsynlegt er til að ljúka samskiptum eða veita þá þjónustu sem óskað hefur verið eftir.</p>
+
+    <!-- Réttindi -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Réttindi þín</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Þú átt rétt á að:</p>
+    <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 40px;">
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none; margin-top: 8px;"></div>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Fá upplýsingar um hvaða persónuupplýsingar við höfum um þig</p>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none; margin-top: 8px;"></div>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Óska eftir leiðréttingu ef upplýsingar eru rangar</p>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none; margin-top: 8px;"></div>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Óska eftir eyðingu netfangsins úr kerfum okkar þegar lög heimila</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hafðu samband -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hafðu samband</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 24px;">Ef þú hefur spurningar um persónuvernd eða meðferð persónuupplýsinga geturðu haft samband við okkur.</p>
+    <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+      <p style="font-size: 16px; font-weight: 500; color: #2F2F2F; margin-bottom: 8px;">Ljómi – Húð og heilsa</p>
+      <a href="mailto:ljomibokun@gmail.com" style="font-size: 15px; color: #A78D7A; text-decoration: none;" style-hover="opacity: 0.7">ljomibokun@gmail.com</a>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

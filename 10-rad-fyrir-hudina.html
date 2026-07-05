@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section style="padding: 100px 0 0; position: relative; overflow: hidden;">
+  <div style="max-width: 1200px; margin: 0 auto; border-radius: 20px; overflow: hidden;">
+    <img src="uploads/pasted-1783108328045-0.png" style="width: 100%; display: block; object-fit: cover;" alt="10 ráð fyrir heilbrigðari húð á veturna">
+  </div>
+</section>
+<section style="padding: 60px 40px 20px; text-align: center;">
+  <div style="max-width: 720px; margin: 0 auto;">
+    <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(168,181,162,0.15); border-radius: 100px; margin-bottom: 28px;">
+      <div style="width: 6px; height: 6px; border-radius: 50%; background: #A8B5A2;"></div>
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #6b7d65;">Húðumhirða</span>
+    </div>
+    <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(32px, 5vw, 52px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 24px; text-wrap: balance;">10 ráð fyrir heilbrigðari húð <span style="color: #A78D7A;">á veturna</span></h1>
+    <p style="font-size: clamp(16px, 1.6vw, 18px); line-height: 1.7; color: rgba(47,47,47,0.55); max-width: 600px; margin: 0 auto; text-wrap: pretty;">Veturinn getur verið krefjandi fyrir húðina. Kalt loft, vindur og þurrt inniloft geta dregið úr raka húðarinnar og valdið þurrki, roða og ertingu. Með einföldum breytingum á húðumhirðunni geturðu hjálpað húðinni að halda raka og ljóma yfir vetrarmánuðina.</p>
+  </div>
+</section>
+
+<!-- 10 RÁÐ -->
+<section style="padding: 40px 40px 100px;">
+  <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px;">
+
+    <!-- Ráð 1 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">1</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Veldu rakagefandi hreinsivöru</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Notaðu milda hreinsivöru sem hreinsar húðina án þess að fjarlægja náttúrulega fituvörn hennar. Forðastu sterkar sápur sem geta aukið þurrk.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 2 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">2</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Notaðu rakakrem kvölds og morgna</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Rakakrem hjálpar húðinni að viðhalda rakajafnvægi. Á veturna getur verið gott að velja ríkara krem en yfir sumarið.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 3 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: #2F2F2F;">3</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Ekki gleyma sólarvörn</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Þótt sólin sé lægra á lofti geta útfjólubláir geislar enn haft áhrif á húðina. Dagleg sólarvörn getur hjálpað til við að vernda húðina gegn ótímabærri öldrun.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 4 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">4</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Forðastu of heitt vatn</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Langar og mjög heitar sturtur geta þurrkað húðina. Veldu frekar volgt vatn og berðu rakakrem á húðina fljótlega eftir sturtu.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 5 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">5</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Drekktu nægan vökva</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Góð vökvun styður við eðlilega starfsemi líkamans og getur einnig haft jákvæð áhrif á almenna húðheilsu.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 6 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: #2F2F2F;">6</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Borðaðu fjölbreytt og næringarríkt</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Mataræði sem inniheldur mikið af ávöxtum, grænmeti, hollri fitu og próteini veitir líkamanum næringarefni sem styðja við heilbrigða húð.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 7 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">7</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Sofðu vel</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Svefn gegnir mikilvægu hlutverki í endurnýjun húðarinnar. Flestir fullorðnir hafa gagn af 7–9 klukkustunda svefni á nóttu.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 8 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">8</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Dragðu úr streitu</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Langvinn streita getur haft áhrif á húðina. Regluleg hreyfing, núvitund, slökun eða gönguferðir geta stuðlað að betri líðan.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 9 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: #2F2F2F;">9</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Verndaðu húðina utandyra</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Notaðu trefil, húfu og hanska þegar kalt er úti. Það getur hjálpað til við að draga úr áhrifum vinds og kulda á húðina.</p>
+      </div>
+    </div>
+
+    <!-- Ráð 10 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 28px; align-items: flex-start; transition: all 0.3s ease;" style-hover="box-shadow: 0 8px 28px rgba(0,0,0,0.08); transform: translateY(-2px)">
+      <div style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+        <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: white;">10</span>
+      </div>
+      <div style="flex: 1; min-width: 0;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 10px;">Leitaðu ráðgjafar ef þörf krefur</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Ef húðin verður mjög þurr, viðkvæm eða þú ert óviss um hvaða húðumhirða hentar þér, getur einstaklingsmiðuð ráðgjöf hjálpað þér að finna lausnir sem henta þínum þörfum.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOTTOM NOTE -->
+<section style="padding: 0 40px 60px;">
+  <div style="max-width: 800px; margin: 0 auto;">
+    <div style="background: linear-gradient(135deg, #A8B5A2, #8da082); border-radius: 20px; padding: 40px 48px; text-align: center;">
+      <p style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: white; text-wrap: pretty;">Mundu: Heilbrigð húð byggist á samspili góðrar húðumhirðu, næringar, svefns og heilbrigðs lífsstíls. Smáar breytingar geta skipt miklu máli til lengri tíma litið.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding: 40px 40px 80px;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <p style="font-size: 16px; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Viltu persónulega ráðgjöf um húðumhirðu og vellíðan?</p>
+    <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+      Bóka ráðgjöf
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+    <p style="font-size: 11px; color: rgba(255,255,255,0.2); margin-top: 8px;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

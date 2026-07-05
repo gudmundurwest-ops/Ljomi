@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO IMAGE PLACEHOLDER -->
+<section style="padding: 100px 0 0; position: relative; overflow: hidden;">
+  <div style="max-width: 1200px; margin: 0 auto; border-radius: 20px; overflow: hidden;">
+    <img src="uploads/pasted-1783184139393-0.png" style="width: 100%; display: block; object-fit: cover;" alt="Streita og húðin">
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<article style="padding: 60px 40px 80px;">
+  <div style="max-width: 720px; margin: 0 auto;">
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 48px;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(167,141,122,0.12); border-radius: 100px; margin-bottom: 24px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A;"></div>
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Streita</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 20px; text-wrap: balance;">Streita og húðin: <span style="color: #A78D7A;">Hvað er tengingin?</span></h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">15. júní 2026 · 5 mín lestur</p>
+    </div>
+
+    <!-- Intro -->
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 24px; text-wrap: pretty;">Við hugsum oft um húðumhirðu sem krem, serum og sólarvörn, en eitt af því sem hefur hvað mest áhrif á húðina er streita. Langvarandi streita getur haft áhrif á hormón, svefn, bólgusvörun og endurnýjun húðarinnar.</p>
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 48px; text-wrap: pretty;">Þess vegna getur húðin oft verið spegill af því hvernig okkur líður.</p>
+
+    <!-- Hvernig hefur streita áhrif -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hvernig hefur streita áhrif á húðina?</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 28px; text-wrap: pretty;">Þegar við verðum fyrir streitu hækkar magn streituhormónsins kortisóls. Ef kortisól er hátt í langan tíma getur það haft neikvæð áhrif á húðina.</p>
+
+    <!-- 5 áhrif -->
+    <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px;">
+      <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; gap: 20px; align-items: flex-start;">
+        <div style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 600; color: white;">1</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 6px;">Meiri bólgur</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Streita getur aukið bólgusvörun líkamans og gert húðvandamál eins og unglingabólur, exem, rósroða og psoriasis verri.</p>
+        </div>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; gap: 20px; align-items: flex-start;">
+        <div style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 600; color: white;">2</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 6px;">Minni kollagenmyndun</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Langvarandi streita getur dregið úr myndun kollagens. Kollagen gefur húðinni styrk og teygjanleika, þannig að skortur getur stuðlað að fínum línum og hrukkum.</p>
+        </div>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; gap: 20px; align-items: flex-start;">
+        <div style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 600; color: #2F2F2F;">3</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 6px;">Slakari húðhindrun</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Streita getur veikt náttúrulega varnarlag húðarinnar. Þá tapar húðin frekar raka og verður viðkvæmari fyrir ertingu.</p>
+        </div>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; gap: 20px; align-items: flex-start;">
+        <div style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 600; color: white;">4</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 6px;">Hægari endurnýjun</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Við langvarandi streitu hægir oft á endurnýjun húðfrumna. Húðin getur því litið þreyttari, daufari og eldri út.</p>
+        </div>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; gap: 20px; align-items: flex-start;">
+        <div style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 600; color: white;">5</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 6px;">Lakari svefn</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Streita hefur gjarnan neikvæð áhrif á svefn. Þar sem húðin endurnýjar sig mest á meðan við sofum getur svefnleysi haft bein áhrif á útlit hennar.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hvað getur þú gert -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 24px;">Hvað getur þú gert?</h2>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 48px;">
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="#A8B5A2" stroke-width="1.5"></circle><path d="M10 7v3l2 2" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Stjórnaðu streitunni</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Regluleg hreyfing, núvitund, jóga eða djúpöndun geta hjálpað til við að lækka streitustig.</p>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 14a6 6 0 0112 0" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path><circle cx="10" cy="8" r="3" stroke="#A78D7A" stroke-width="1.5"></circle></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Sofðu vel</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Markmiðið er 7–9 klukkustunda góður svefn á hverri nóttu.</p>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M6 14l4-8 4 8M8 10h4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Borðaðu fjölbreytt</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Mataræði ríkt af grænmeti, ávöxtum, hollri fitu og próteinum styður bæði húðina og streituþol líkamans.</p>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16V8l6-5 6 5v8" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Hreyfðu þig reglulega</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Hreyfing getur dregið úr streituhormónum og aukið vellíðan.</p>
+      </div>
+    </div>
+
+    <!-- Húðumhirða ráð -->
+    <div style="background: rgba(168,181,162,0.1); border-radius: 16px; padding: 28px 32px; border-left: 4px solid #A8B5A2; margin-bottom: 48px;">
+      <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 10px;">Hugsaðu vel um húðina</h4>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.6);">Notaðu mild hreinsiefni, rakakrem og sólarvörn daglega. Þegar húðin er undir álagi þarf hún oft meiri raka og mildari umhirðu.</p>
+    </div>
+
+    <!-- Callout -->
+    <div style="background: linear-gradient(135deg, #A78D7A, #967c6a); border-radius: 20px; padding: 44px 48px; text-align: center; margin-bottom: 48px;">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: white; margin-bottom: 16px;">Lítil breyting getur skipt miklu máli</h3>
+      <p style="font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.8); text-wrap: pretty;">Það er eðlilegt að upplifa streitu af og til. Það sem skiptir mestu máli er hvernig við bregðumst við henni. Með reglulegum svefni, hollu mataræði, hreyfingu og góðri húðumhirðu geturðu bæði bætt almenna líðan og hjálpað húðinni að endurheimta náttúrulegan ljóma.</p>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align: center;">
+      <p style="font-size: 16px; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Viltu persónulega ráðgjöf um húðumhirðu og vellíðan?</p>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+        Bóka ráðgjöf
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+    <p style="font-size: 11px; color: rgba(255,255,255,0.2); margin-top: 8px;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

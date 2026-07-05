@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO IMAGE PLACEHOLDER -->
+<section style="padding: 100px 0 0; position: relative; overflow: hidden;">
+  <div style="max-width: 1200px; margin: 0 auto; border-radius: 20px; overflow: hidden;">
+    <img src="uploads/pasted-1783109115751-0.png" style="width: 100%; display: block; object-fit: cover;" alt="Hvernig svefn hefur áhrif á húðheilsu">
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<article style="padding: 60px 40px 80px;">
+  <div style="max-width: 720px; margin: 0 auto;">
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 48px;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(168,181,162,0.15); border-radius: 100px; margin-bottom: 24px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #A8B5A2;"></div>
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #6b7d65;">Svefn</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 20px; text-wrap: balance;">Hvernig svefn hefur áhrif á <span style="color: #A78D7A;">húðheilsu</span></h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">25. júní 2026 · 5 mín lestur</p>
+    </div>
+
+    <!-- Intro -->
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 24px; text-wrap: pretty;">Svefn er einn af mikilvægustu þáttunum fyrir almenna heilsu og vellíðan – og það á einnig við um húðina. Á meðan við sofum fer líkaminn í gegnum fjölmörg endurnýjunarferli sem styðja við eðlilega starfsemi húðarinnar og hjálpa henni að jafna sig eftir álag dagsins.</p>
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 48px; text-wrap: pretty;">Þótt engin húðvara geti komið í stað góðs nætursvefns getur reglulegur og nægur svefn verið mikilvægur hluti af heilbrigðri húðumhirðu.</p>
+
+    <!-- Section 1 -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 20px;">Hvað gerist í húðinni á meðan við sofum?</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px; text-wrap: pretty;">Á meðan við sofum vinnur líkaminn að viðhaldi og endurnýjun vefja. Húðin fær tækifæri til að jafna sig eftir áhrif umhverfisins, svo sem sólarljóss, mengunar og daglegs álags. Eðlileg endurnýjun húðfrumna og viðgerð á húðinni eru hluti af þessum ferlum.</p>
+
+    <!-- Section 2 -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 20px;">Skortur á svefni getur haft áhrif á útlit húðarinnar</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px; text-wrap: pretty;">Þegar svefn verður of stuttur eða gæði hans eru lítil getur það endurspeglast í húðinni. Margir taka eftir því að húðin verður:</p>
+    <div style="background: white; border-radius: 16px; padding: 28px 32px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.04);">
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.7);">Daufari og líflausari</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.7);">Þurrari</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.7);">Viðkvæmari</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.7);">Með meiri bauga eða þrota undir augum</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.7);">Almennt þreyttari í útliti</span>
+        </div>
+      </div>
+    </div>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px; text-wrap: pretty;">Rannsóknir benda einnig til þess að langvarandi svefnskortur geti haft neikvæð áhrif á starfsemi húðvarnarinnar og dregið úr getu húðarinnar til að jafna sig eftir álag.</p>
+
+    <!-- Section 3 -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 20px;">Svefn og öldrun húðar</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px; text-wrap: pretty;">Öldrun húðar ræðst af mörgum þáttum, þar á meðal erfðum, sólarljósi, reykingum, næringu og lífsstíl. Svefn er einn af þeim þáttum sem geta haft áhrif á hvernig húðin eldist með tímanum.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px; text-wrap: pretty;">Þó að góður svefn komi ekki í veg fyrir hrukkur getur hann stutt við eðlilega endurnýjun húðarinnar og verið hluti af heildrænni nálgun að heilbrigðri húð og fyrirbyggjandi öldrun.</p>
+
+    <!-- Section 4 -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 20px;">Hvernig geturðu bætt svefninn?</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Hér eru nokkur einföld ráð sem geta stuðlað að betri svefni:</p>
+    <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px;">
+      <div style="display: flex; gap: 16px; align-items: flex-start; background: white; border-radius: 14px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#A8B5A2" stroke-width="1.5"></circle><path d="M8 5v3l2 2" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Reyndu að fara á svipaðan tíma að sofa á hverju kvöldi.</p>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: flex-start; background: white; border-radius: 14px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12a6 6 0 018-8" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Stefndu að 7–9 klukkustunda svefni á nóttu ef það hentar þínum þörfum.</p>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: flex-start; background: white; border-radius: 14px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="3" y="3" width="10" height="10" rx="2" stroke="#A8B5A2" stroke-width="1.5"></rect></svg>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Takmarkaðu skjánotkun síðustu klukkustundina fyrir svefn.</p>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: flex-start; background: white; border-radius: 14px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3a5 5 0 00-7 7l5 5 5-5a5 5 0 00-3-7z" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Hafðu svefnherbergið svalt, dimmt og hljóðlátt.</p>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: flex-start; background: white; border-radius: 14px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13V7l5-4 5 4v6" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Forðastu mikið magn koffíns og áfengis seint á daginn.</p>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: flex-start; background: white; border-radius: 14px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <div style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12l4-8 4 8M6 8h4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.65);">Stundaðu reglulega hreyfingu, en forðastu mjög erfiðar æfingar rétt fyrir svefn.</p>
+      </div>
+    </div>
+
+    <!-- Section 5 -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 20px;">Heildræn nálgun skiptir máli</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px; text-wrap: pretty;">Húðheilsa byggist sjaldnast á einum þætti. Besta árangurinn næst yfirleitt með samspili góðrar húðumhirðu, næringarríks mataræðis, reglulegrar hreyfingar, streitustjórnunar og nægs svefns.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px; text-wrap: pretty;">Ef þú ert að vinna markvisst að því að bæta húðheilsu þína er því skynsamlegt að líta á svefn sem mikilvægan hluta af daglegri sjálfsumhirðu – rétt eins og rakakrem, sólarvörn og hollt mataræði.</p>
+
+    <!-- Callout -->
+    <div style="background: linear-gradient(135deg, #A8B5A2, #8da082); border-radius: 20px; padding: 40px 48px; text-align: center; margin-bottom: 48px;">
+      <p style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: white; text-wrap: pretty;">Góður svefn er ein besta gjöfin sem þú getur gefið húðinni – og heilsu þinni yfirleitt.</p>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align: center;">
+      <p style="font-size: 16px; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Viltu persónulega ráðgjöf um húðumhirðu og vellíðan?</p>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+        Bóka ráðgjöf
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+    <p style="font-size: 11px; color: rgba(255,255,255,0.2); margin-top: 8px;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

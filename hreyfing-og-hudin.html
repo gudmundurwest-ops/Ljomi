@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO IMAGE PLACEHOLDER -->
+<section style="padding: 100px 0 0; position: relative; overflow: hidden;">
+  <div style="max-width: 1200px; margin: 0 auto; border-radius: 20px; overflow: hidden;">
+    <img src="uploads/pasted-1783185218114-0.png" style="width: 100%; display: block; object-fit: cover;" alt="Hreyfing og áhrif hennar á húðina">
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<article style="padding: 60px 40px 80px;">
+  <div style="max-width: 720px; margin: 0 auto;">
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 48px;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(168,181,162,0.15); border-radius: 100px; margin-bottom: 24px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #A8B5A2;"></div>
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #6b7d65;">Hreyfing</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 20px; text-wrap: balance;">Hreyfing og áhrif hennar <span style="color: #A78D7A;">á húðina</span></h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">5. júní 2026 · 6 mín lestur</p>
+    </div>
+
+    <!-- Intro -->
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 48px; text-wrap: pretty;">Við tengjum hreyfingu oft við betri líkamlega heilsu og aukna orku, en regluleg hreyfing getur einnig haft jákvæð áhrif á húðina. Þó að engin æfing geti stöðvað öldrun stuðlar hreyfing að betra blóðflæði, minni bólgum og bættri heilsu líkamans í heild – og það endurspeglast oft í húðinni.</p>
+
+    <!-- Hvernig hefur hreyfing áhrif -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 24px;">Hvernig hefur hreyfing áhrif á húðina?</h2>
+
+    <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px;">
+      <!-- 1 -->
+      <div style="background: white; border-radius: 18px; padding: 32px 36px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 24px; align-items: flex-start;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">1</span>
+        </div>
+        <div style="flex: 1; min-width: 0;">
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Betra blóðflæði</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6); margin-bottom: 12px;">Þegar þú hreyfir þig eykst blóðflæði til húðarinnar. Blóðið flytur súrefni og næringarefni til húðfrumna og hjálpar til við að fjarlægja úrgangsefni.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <span style="padding: 6px 14px; background: #F8F6F3; border-radius: 100px; font-size: 12px; color: rgba(47,47,47,0.55);">Heilbrigðari húðlitur</span>
+            <span style="padding: 6px 14px; background: #F8F6F3; border-radius: 100px; font-size: 12px; color: rgba(47,47,47,0.55);">Meiri ljómi</span>
+            <span style="padding: 6px 14px; background: #F8F6F3; border-radius: 100px; font-size: 12px; color: rgba(47,47,47,0.55);">Betri næring húðfrumna</span>
+          </div>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div style="background: white; border-radius: 18px; padding: 32px 36px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 24px; align-items: flex-start;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">2</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Minni bólgur</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Regluleg hreyfing getur dregið úr langvinnri lágstigsbólgu í líkamanum. Minni bólga getur haft jákvæð áhrif á ýmis húðvandamál, þar á meðal unglingabólur og aðrar bólgutengdar húðbreytingar.</p>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div style="background: white; border-radius: 18px; padding: 32px 36px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 24px; align-items: flex-start;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: #2F2F2F;">3</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Betri kollagenvernd</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Hreyfing eykur ekki kollagen beint, en með því að bæta blóðrás, draga úr oxunarálagi og styðja almenna heilsu getur hún hjálpað húðinni að viðhalda styrk og teygjanleika lengur.</p>
+        </div>
+      </div>
+      <!-- 4 -->
+      <div style="background: white; border-radius: 18px; padding: 32px 36px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 24px; align-items: flex-start;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">4</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Minni streita</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Hreyfing örvar losun endorfína og getur dregið úr streitu. Þar sem langvarandi streita getur haft neikvæð áhrif á húðina getur regluleg hreyfing einnig stuðlað að heilbrigðari húð.</p>
+        </div>
+      </div>
+      <!-- 5 -->
+      <div style="background: white; border-radius: 18px; padding: 32px 36px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); display: flex; gap: 24px; align-items: flex-start;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">5</span>
+        </div>
+        <div>
+          <h3 style="font-size: 17px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Betri svefn</h3>
+          <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Fólk sem hreyfir sig reglulega sefur oft betur. Svefn er sá tími þegar húðin endurnýjar sig mest og því getur góður svefn haft jákvæð áhrif á húðheilsu.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sviti -->
+    <div style="background: rgba(221,208,196,0.2); border-radius: 16px; padding: 28px 32px; margin-bottom: 48px;">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: #2F2F2F; margin-bottom: 12px;">Svitnar húðin út eiturefni?</h3>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.6); margin-bottom: 10px;">Algengur misskilningur er að sviti hreinsi húðina af eiturefnum. Í raun er meginhlutverk svita að kæla líkamann. Lifrin og nýrun sjá um að hreinsa megnið af úrgangsefnum líkamans.</p>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.6);">Hins vegar getur sviti hjálpað til við að halda svitaholum opnum ef húðin er hreinsuð eftir æfingu.</p>
+    </div>
+
+    <!-- Hvernig verndar þú húðina -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 24px;">Hvernig verndar þú húðina við hreyfingu?</h2>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 48px;">
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="#A8B5A2" stroke-width="1.5"></circle><path d="M7 10l2 2 4-4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Hreinsaðu húðina eftir æfingu</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Sviti, olía og óhreinindi geta safnast á húðinni. Mild hreinsun eftir æfingu getur dregið úr líkum á stífluðum svitaholum.</p>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4c-1.5 3-5 4.5-5 9a5 5 0 0010 0c0-4.5-3.5-6-5-9z" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Drekktu nægan vökva</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Góð vökvun styður eðlilega starfsemi húðar og líkamans.</p>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" stroke="#A8B5A2" stroke-width="1.5"></circle><path d="M10 2v3M10 15v3M2 10h3M15 10h3" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Notaðu sólarvörn utandyra</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Ef þú hreyfir þig utandyra er mikilvægt að nota breiðvirka sólarvörn allt árið um kring.</p>
+      </div>
+      <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);">
+        <div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(167,141,122,0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16V8l6-5 6 5v8" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h4 style="font-size: 15px; font-weight: 600; color: #2F2F2F; margin-bottom: 8px;">Forðastu of mikla núning</h4>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(47,47,47,0.55);">Þröng eða blaut íþróttaföt geta aukið ertingu hjá sumum. Skiptu í þurr og hrein föt eftir æfingu.</p>
+      </div>
+    </div>
+
+    <!-- Hversu mikil hreyfing -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hversu mikil hreyfing þarf?</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 20px;">Samkvæmt Alþjóðaheilbrigðismálastofnuninni (WHO) er ráðlagt að fullorðnir stundi:</p>
+    <div style="background: white; border-radius: 16px; padding: 24px 28px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A8B5A2; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">150–300 mínútur af meðalákafri hreyfingu á viku</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 8px; height: 8px; border-radius: 50%; background: #A78D7A; flex: none;"></div>
+          <span style="font-size: 15px; color: rgba(47,47,47,0.65);">75–150 mínútur af kröftugri hreyfingu á viku</span>
+        </div>
+      </div>
+    </div>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 48px;">Jafnvel stuttar göngur eða regluleg dagleg hreyfing geta haft jákvæð áhrif á bæði heilsu og húð.</p>
+
+    <!-- Callout -->
+    <div style="background: linear-gradient(135deg, #A8B5A2, #8da082); border-radius: 20px; padding: 44px 48px; text-align: center; margin-bottom: 48px;">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: white; margin-bottom: 16px;">Hreyfing er fjárfesting í húðinni</h3>
+      <p style="font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.8); text-wrap: pretty;">Dýr húðvörukrem geta verið góð viðbót, en þau geta ekki komið í stað reglulegrar hreyfingar, góðs svefns og holls mataræðis. Húð sem fær nægt súrefni, næringu og góðan bata hefur meiri möguleika á að halda náttúrulegum ljóma sínum til lengri tíma.</p>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align: center;">
+      <p style="font-size: 16px; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Viltu persónulega ráðgjöf um húðumhirðu og vellíðan?</p>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+        Bóka ráðgjöf
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+    <p style="font-size: 11px; color: rgba(255,255,255,0.2); margin-top: 8px;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

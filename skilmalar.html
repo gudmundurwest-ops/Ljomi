@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<article style="padding: 140px 40px 100px;">
+  <div style="max-width: 680px; margin: 0 auto;">
+
+    <div style="margin-bottom: 48px;">
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 42px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 16px;">Skilmálar</h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">Síðast uppfært: 4. júlí 2026</p>
+    </div>
+
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Velkomin á Ljóma – Húð og heilsa.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Með því að nota þessa vefsíðu samþykkir þú eftirfarandi skilmála.</p>
+
+    <!-- Tilgangur -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Tilgangur vefsíðunnar</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Ljómi er upplýsingavefur sem veitir fræðslu, ráðleggingar og innblástur um húðheilsu, lífsstíl, næringu, hreyfingu, svefn, andlega vellíðan, ferðalög og fagurfræðilegar meðferðir.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Efnið er ætlað til almennrar fræðslu og upplýsinga.</p>
+
+    <!-- Heilbrigðisfyrirvari -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Heilbrigðisfyrirvari</h2>
+    <div style="background: rgba(167,141,122,0.08); border-radius: 16px; padding: 28px 32px; border-left: 4px solid #A78D7A; margin-bottom: 40px;">
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 14px; font-weight: 500;">Upplýsingar á þessari vefsíðu koma ekki í stað ráðgjafar, greiningar eða meðferðar frá lækni eða öðru heilbrigðisstarfsfólki.</p>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65);">Áður en breytingar eru gerðar á mataræði, lífsstíl, notkun fæðubótarefna eða farið er í læknisfræðilegar eða fagurfræðilegar meðferðir er ráðlagt að leita ráðgjafar hjá viðeigandi heilbrigðisstarfsfólki.</p>
+    </div>
+
+    <!-- Ábyrgð -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Ábyrgð</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Við leggjum okkur fram um að birta áreiðanlegt og uppfært efni. Þrátt fyrir það getum við ekki ábyrgst að allar upplýsingar séu alltaf tæmandi, villulausar eða uppfærðar á hverjum tíma.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Notkun efnis og upplýsinga á vefsíðunni er á ábyrgð notanda.</p>
+
+    <!-- Höfundarréttur -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Höfundarréttur</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Allt efni á þessari vefsíðu, þar á meðal textar, myndir, hönnun og annað efni, er eign Ljóma nema annað sé tekið fram.</p>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Óheimilt er að afrita, dreifa eða birta efnið án skriflegs leyfis.</p>
+
+    <!-- Tenglar -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Tenglar á aðrar vefsíður</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Á vefsíðunni kunna að vera tenglar á aðrar vefsíður. Ljómi ber ekki ábyrgð á efni, þjónustu eða persónuverndarstefnum þeirra.</p>
+
+    <!-- Breytingar -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Breytingar á skilmálum</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 40px;">Ljómi áskilur sér rétt til að uppfæra þessa skilmála þegar þörf krefur. Nýjasta útgáfan verður ávallt birt á þessari síðu.</p>
+
+    <!-- Hafðu samband -->
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Hafðu samband</h2>
+    <p style="font-size: 16px; line-height: 1.85; color: rgba(47,47,47,0.65); margin-bottom: 24px;">Ef þú hefur spurningar varðandi þessa skilmála geturðu haft samband við okkur:</p>
+    <div style="background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); margin-bottom: 40px;">
+      <p style="font-size: 16px; font-weight: 500; color: #2F2F2F; margin-bottom: 8px;">Ljómi – Húð og heilsa</p>
+      <a href="mailto:ljomibokun@gmail.com" style="font-size: 15px; color: #A78D7A; text-decoration: none;" style-hover="opacity: 0.7">ljomibokun@gmail.com</a>
+    </div>
+
+    <!-- Lokaorð -->
+    <div style="background: rgba(168,181,162,0.1); border-radius: 16px; padding: 24px 28px;">
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.6); text-wrap: pretty;">Markmið Ljóma er að miðla áreiðanlegum upplýsingum og stuðla að upplýstri ákvörðunartöku. Við hvetjum lesendur ávallt til gagnrýninnar hugsunar og einstaklingsmiðaðrar ráðgjafar þegar við á.</p>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+  </div>
+</footer>
+
+<svg width="129" height="42" viewBox="0 0 129 42" preserveAspectRatio="none" style="position: absolute; left: -21px; top: -7px; width: 129px; height: 42px; overflow: visible; fill: none; stroke: #8a8378; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M112 18 L114 18 L112 19 L107 20 L98 20 L90 18 L82 15 L74 11 L63 8 L53 6 L45 6 L37 6 L32 6 L27 6 L22 6 L18 6 L14 7 L8 8 L5 8 L3 9 L1 10 L0 13 L0 15 L0 18 L0 21 L0 25 L0 29 L1 32 L6 37 L9 39 L16 41 L25 42 L35 42 L46 42 L58 42 L69 40 L78 39 L87 37 L94 36 L98 35 L103 34 L110 32 L113 31 L116 30 L118 28 L120 26 L122 24 L124 22 L126 20 L127 18 L128 16 L129 13 L129 10 L127 7 L124 5 L118 3 L112 1 L106 1 L98 1 L93 1 L87 1 L82 0 L78 0 L75 0 L73 0 L68 0 L66 0 L63 1 L61 2 L59 3 L57 5 L55 6"></path></svg></x-dc>
+</body>
+</html>

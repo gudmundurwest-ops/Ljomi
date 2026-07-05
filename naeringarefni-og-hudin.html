@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAV -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(248,246,243,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 12px rgba(0,0,0,0.06);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px;">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </a>
+    <a href="index.html" style="font-size: 13px; color: #A78D7A; text-decoration: none; display: flex; align-items: center; gap: 6px; font-weight: 500;" style-hover="opacity: 0.7">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M12 7H2M6 3L2 7l4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Til baka
+    </a>
+  </div>
+</nav>
+
+<!-- HERO IMAGE -->
+<section style="padding: 100px 0 0; position: relative; overflow: hidden;">
+  <div style="max-width: 1200px; margin: 0 auto; border-radius: 20px; overflow: hidden;">
+    <img src="uploads/pasted-1783183701274-0.png" style="width: 100%; display: block; object-fit: cover;" alt="Næringarefni sem styðja við húðina">
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<article style="padding: 60px 40px 80px;">
+  <div style="max-width: 720px; margin: 0 auto;">
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 48px;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(167,141,122,0.12); border-radius: 100px; margin-bottom: 24px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A;"></div>
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Næring</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 500; line-height: 1.2; color: #2F2F2F; margin-bottom: 20px; text-wrap: balance;">Næringarefni sem styðja við <span style="color: #A78D7A;">húðina</span></h1>
+      <p style="font-size: 14px; color: rgba(47,47,47,0.4);">20. júní 2026 · 6 mín lestur</p>
+    </div>
+
+    <!-- Intro -->
+    <p style="font-size: 17px; line-height: 1.85; color: rgba(47,47,47,0.7); margin-bottom: 48px; text-wrap: pretty;">Falleg og heilbrigð húð byrjar ekki aðeins með góðri húðumhirðu heldur einnig því sem þú setur ofan í þig. Húðin er stærsta líffæri líkamans og þarf stöðugt á réttum næringarefnum að halda til að viðhalda raka, mýkt, ljóma og náttúrulegri endurnýjun.</p>
+
+    <!-- 1. Prótein -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">1</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">Prótein – byggingarefni húðarinnar</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Prótein veita líkamanum amínósýrur sem eru nauðsynlegar til að mynda kollagen og elastín. Skortur getur dregið úr endurnýjun húðar og seinkað gróanda.</p>
+      <div style="padding: 16px 20px; background: #F8F6F3; border-radius: 12px;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 10px;">Góðar uppsprettur</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Fiskur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Egg</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Kjúklingur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Grísk jógúrt</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Belgjurtir</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. C-vítamín -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">2</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">C-vítamín – lykill að kollagenmyndun</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 16px;">C-vítamín er eitt mikilvægasta vítamínið fyrir húðina. Það stuðlar að myndun kollagens og ver frumur gegn oxunarálagi.</p>
+      <div style="padding: 16px 20px; background: #F8F6F3; border-radius: 12px;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 10px;">Góðar uppsprettur</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Papríka</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Kiwi</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Jarðarber</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Appelsínur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Spergilkál</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Omega-3 -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: #2F2F2F;">3</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">Omega-3 fitusýrur – fyrir raka og mýkt</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Omega-3 hjálpar til við að styrkja húðhindrunina, minnka bólgur og stuðla að heilbrigðari húð.</p>
+      <div style="padding: 16px 20px; background: #F8F6F3; border-radius: 12px;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 10px;">Góðar uppsprettur</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Lax</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Makríll</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Sardínur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Hörfræ</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Chiafræ</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Valhnetur</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Sink -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">4</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">Sink – styður við endurnýjun</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 16px;">Sink gegnir mikilvægu hlutverki í viðgerð húðar, sáragræðslu og getur hjálpað til við að halda bólgum í skefjum.</p>
+      <div style="padding: 16px 20px; background: #F8F6F3; border-radius: 12px;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 10px;">Góðar uppsprettur</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Nautakjöt</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Graskersfræ</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Skelfiskur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Hnetur</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. A-vítamín -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A78D7A, #c4a68f); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">5</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">A-vítamín – stuðlar að endurnýjun frumna</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 16px;">A-vítamín hjálpar húðfrumum að endurnýjast og styður við eðlilega starfsemi húðarinnar.</p>
+      <div style="padding: 16px 20px; background: #F8F6F3; border-radius: 12px;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 10px;">Góðar uppsprettur</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Gulrætur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Sætar kartöflur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Spínat</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Egg</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. E-vítamín -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 20px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #DDD0C4, #e8ddd3); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: #2F2F2F;">6</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">E-vítamín – náttúruleg andoxunarvörn</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 16px;">E-vítamín vinnur með C-vítamíni að því að verja húðina gegn skaðlegum sindurefnum.</p>
+      <div style="padding: 16px 20px; background: #F8F6F3; border-radius: 12px;">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A; display: block; margin-bottom: 10px;">Góðar uppsprettur</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Möndlur</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Avókadó</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Sólblómafræ</span>
+          <span style="padding: 6px 14px; background: white; border-radius: 100px; font-size: 13px; color: rgba(47,47,47,0.6);">Ólífuolía</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Vatn -->
+    <div style="background: white; border-radius: 18px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 48px;">
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+        <div style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #A8B5A2, #c4d0be); display: flex; align-items: center; justify-content: center;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; color: white;">7</span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">Vatn – gleymda næringarefnið</h2>
+      </div>
+      <p style="font-size: 15px; line-height: 1.8; color: rgba(47,47,47,0.65);">Jafnvel vægur vökvaskortur getur haft áhrif á áferð og teygjanleika húðarinnar. Regluleg vökvainntaka styður eðlilega starfsemi húðar.</p>
+    </div>
+
+    <!-- Callout -->
+    <div style="background: linear-gradient(135deg, #A78D7A, #967c6a); border-radius: 20px; padding: 44px 48px; text-align: center; margin-bottom: 48px;">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; color: white; margin-bottom: 16px;">Ljómi byrjar innan frá</h3>
+      <p style="font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.8); text-wrap: pretty;">Engin ein fæða eða fæðubót getur breytt húðinni á einni nóttu. Langvarandi árangur fæst með fjölbreyttu mataræði sem er ríkt af próteinum, hollri fitu, ávöxtum, grænmeti og nægri vökvainntöku. Þegar líkaminn fær þau næringarefni sem hann þarf nýtur húðin þess einnig – með meiri ljóma, betri raka og heilbrigðara útliti.</p>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align: center;">
+      <p style="font-size: 16px; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Viltu persónulega ráðgjöf um næringu og húðheilsu?</p>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+        Bóka ráðgjöf
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer style="padding: 40px; background: #2F2F2F;">
+  <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+    <p style="font-size: 11px; color: rgba(255,255,255,0.2); margin-top: 8px;">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

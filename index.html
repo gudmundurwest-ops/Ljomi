@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ljómi – Húð og heilsa</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ljómi – Húð og heilsa: fræðsla, ráðgjöf og innblástur um húðheilsu, lífsstíl, næringu, hreyfingu, ferðalög og vellíðan.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideIn { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes chatBounce { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: #2F2F2F; background: #F8F6F3; overflow-x: hidden; }
+    ::selection { background: rgba(167,141,122,0.25); }
+  </style>
+</helmet>
+
+<!-- STICKY NAVIGATION -->
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; transition: all 0.4s ease; background: {{ navBg }}; box-shadow: {{ navShadow }}; backdrop-filter: {{ navBackdrop }};">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: {{ navHeight }};">
+    <!-- Logo -->
+    <div style="display: flex; align-items: center; gap: 12px; cursor: pointer;" onClick="{{ scrollToTop }}">
+      <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 44px; width: 44px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+      <span style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; letter-spacing: 2px; color: #2F2F2F;">LJÓMI</span>
+    </div>
+    <!-- Desktop Nav -->
+    <div style="display: flex; align-items: center; gap: 32px; {{ hideOnMobile }}">
+      <a href="#um-okkur" style="font-size: 13px; font-weight: 400; color: #2F2F2F; text-decoration: none; letter-spacing: 0.5px; opacity: 0.7; transition: opacity 0.3s;" style-hover="opacity: 1">Um Ljóma</a>
+      <a href="#fraedsla" style="font-size: 13px; font-weight: 400; color: #2F2F2F; text-decoration: none; letter-spacing: 0.5px; opacity: 0.7; transition: opacity 0.3s;" style-hover="opacity: 1">Fræðsla</a>
+      <a href="#thjonustur" style="font-size: 13px; font-weight: 400; color: #2F2F2F; text-decoration: none; letter-spacing: 0.5px; opacity: 0.7; transition: opacity 0.3s;" style-hover="opacity: 1">Ráðgjöf</a>
+      <a href="#umsagnir" style="font-size: 13px; font-weight: 400; color: #2F2F2F; text-decoration: none; letter-spacing: 0.5px; opacity: 0.7; transition: opacity 0.3s;" style-hover="opacity: 1">Umsagnir</a>
+      <a href="blogg.html" style="font-size: 13px; font-weight: 400; color: #2F2F2F; text-decoration: none; letter-spacing: 0.5px; opacity: 0.7; transition: opacity 0.3s;" style-hover="opacity: 1">Blogg</a>
+      <a href="#hafdu-samband" style="font-size: 13px; font-weight: 400; color: #2F2F2F; text-decoration: none; letter-spacing: 0.5px; opacity: 0.7; transition: opacity 0.3s;" style-hover="opacity: 1">Hafðu samband</a>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 24px; background: #A78D7A; color: white; font-size: 13px; font-weight: 500; letter-spacing: 0.5px; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(167,141,122,0.35)">Bóka ráðgjöf</a>
+    </div>
+    <!-- Mobile menu button -->
+    <button onClick="{{ toggleMobileMenu }}" style="display: none; {{ showOnMobile }}; background: none; border: none; cursor: pointer; padding: 8px;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F2F2F" stroke-width="2">
+        <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </sc-if>
+        <sc-if value="{{ mobileMenuClosed }}" hint-placeholder-val="{{ true }}">
+          <line x1="3" y1="8" x2="21" y2="8"></line>
+          <line x1="3" y1="16" x2="21" y2="16"></line>
+        </sc-if>
+      </svg>
+    </button>
+  </div>
+  <!-- Mobile Menu -->
+  <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; top: 100%; left: 0; right: 0; background: rgba(248,246,243,0.98); backdrop-filter: blur(20px); border-top: 1px solid rgba(0,0,0,0.06); padding: 20px 40px 28px; display: flex; flex-direction: column; gap: 16px; animation: fadeIn 0.3s ease;">
+      <a href="#um-okkur" onClick="{{ closeMobileMenu }}" style="font-size: 15px; color: #2F2F2F; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05);">Um Ljóma</a>
+      <a href="#fraedsla" onClick="{{ closeMobileMenu }}" style="font-size: 15px; color: #2F2F2F; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05);">Fræðsla</a>
+      <a href="#thjonustur" onClick="{{ closeMobileMenu }}" style="font-size: 15px; color: #2F2F2F; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05);">Ráðgjöf</a>
+      <a href="#umsagnir" onClick="{{ closeMobileMenu }}" style="font-size: 15px; color: #2F2F2F; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05);">Umsagnir</a>
+      <a href="blogg.html" style="font-size: 15px; color: #2F2F2F; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05);">Blogg</a>
+      <a href="#hafdu-samband" onClick="{{ closeMobileMenu }}" style="font-size: 15px; color: #2F2F2F; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05);">Hafðu samband</a>
+      <a href="bokun.html" style="display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 100px; margin-top: 4px;">Bóka ráðgjöf</a>
+    </div>
+  </sc-if>
+</nav>
+
+<!-- HERO SECTION -->
+<section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; padding: 120px 40px 80px; overflow: hidden;">
+  <!-- Background decoration -->
+  <div style="position: absolute; top: -100px; right: -100px; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(168,181,162,0.12) 0%, transparent 70%); pointer-events: none;"></div>
+  <div style="position: absolute; bottom: -50px; left: -50px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(221,208,196,0.15) 0%, transparent 70%); pointer-events: none;"></div>
+  
+  <div style="max-width: 1280px; width: 100%; display: flex; align-items: center; gap: 80px; {{ heroLayout }}">
+    <!-- Left content -->
+    <div style="flex: 1; min-width: 0; animation: fadeInUp 1s ease;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(168,181,162,0.15); border-radius: 100px; margin-bottom: 28px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #A8B5A2;"></div>
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: #6b7d65;">Húð · Heilsa · Vellíðan</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(36px, 5vw, 64px); font-weight: 500; line-height: 1.15; color: #2F2F2F; margin-bottom: 24px; text-wrap: balance;">
+        Ljómi<br><span style="color: #A78D7A;">Húð og heilsa</span>
+      </h1>
+      <p style="font-size: clamp(16px, 1.8vw, 19px); line-height: 1.7; color: rgba(47,47,47,0.65); max-width: 520px; margin-bottom: 40px; text-wrap: pretty;">
+        Fræðsla, ráðgjöf og stuðningur fyrir heilbrigðari húð, betri líðan og aukna vellíðan.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 16px;">
+        <a href="bokun.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 36px; background: #A78D7A; color: white; font-size: 15px; font-weight: 500; letter-spacing: 0.3px; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,141,122,0.3)">
+          Bóka ráðgjöf
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+        <a href="#fraedsla" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 36px; background: transparent; color: #2F2F2F; font-size: 15px; font-weight: 500; letter-spacing: 0.3px; text-decoration: none; border-radius: 100px; border: 1.5px solid rgba(47,47,47,0.2); transition: all 0.3s ease;" style-hover="border-color: #A78D7A; color: #A78D7A; transform: translateY(-2px)">
+          Skoða fræðslu
+        </a>
+      </div>
+    </div>
+    <!-- Right: Hero image placeholder -->
+    <div style="flex: 1; min-width: 0; animation: fadeInUp 1s ease 0.2s; animation-fill-mode: both; {{ heroImageHide }}">
+      <div style="width: 100%; aspect-ratio: 4/5; max-width: 480px; border-radius: 200px 200px 20px 20px; overflow: hidden; position: relative; background: linear-gradient(135deg, #DDD0C4 0%, #e8ddd3 50%, #A8B5A2 100%);">
+        <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;" alt="Ljómi lógó">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section style="padding: 0 40px 100px;">
+  <div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; {{ pillarsGrid }}">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 16px; background: white; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.3s ease;" style-hover="transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08)">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="7" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M10 24c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path><path d="M20 8l2-2M22 12h2" stroke="#A78D7A" stroke-width="1.2" stroke-linecap="round"></path></svg>
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Yngri útlit</span>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 16px; background: white; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.3s ease;" style-hover="transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08)">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="9" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M16 12v5l3 3" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Meiri orka</span>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 16px; background: white; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.3s ease;" style-hover="transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08)">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M22 16a6 6 0 01-12 0" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path><circle cx="16" cy="12" r="4" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M12 12l-1-2M20 12l1-2" stroke="#A78D7A" stroke-width="1.2" stroke-linecap="round"></path></svg>
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Betri svefn</span>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 16px; background: white; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.3s ease;" style-hover="transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08)">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 6c-2 4-6 6-6 12a6 6 0 0012 0c0-6-4-8-6-12z" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14 20c0-1.1.9-2 2-2s2 .9 2 2" stroke="#A78D7A" stroke-width="1.2" stroke-linecap="round"></path></svg>
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Næring</span>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 16px; background: white; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.3s ease;" style-hover="transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08)">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 8v4M16 20v4M12 16H8M24 16h-4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path><circle cx="16" cy="16" r="3" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M11 11l2 2M19 19l2 2M11 21l2-2M19 13l2-2" stroke="#A78D7A" stroke-width="1.2" stroke-linecap="round"></path></svg>
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #A78D7A;">Vellíðan</span>
+    </div>
+  </div>
+</section>
+
+<!-- UM OKKUR -->
+<section id="um-okkur" style="padding: 100px 40px; background: white;">
+  <div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; {{ aboutGrid }}">
+    <!-- Image placeholder -->
+    <div style="aspect-ratio: 4/5; border-radius: 20px; overflow: hidden; position: relative;">
+      <img src="uploads/pasted-1783102705212-0.png" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;" alt="Stofnendur Ljóma">
+    </div>
+    <!-- Content -->
+    <div>
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #A8B5A2; margin-bottom: 16px; display: block;">Um Ljóma</span>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; line-height: 1.25; color: #2F2F2F; margin-bottom: 24px;">Áreiðanleg fræðsla og <span style="color: #A78D7A;">persónuleg ráðgjöf</span></h2>
+      <p style="font-size: 16px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 20px; text-wrap: pretty;">
+        Markmið Ljóma er að miðla áreiðanlegri fræðslu og styðja einstaklinga í átt að betri heilsu og vellíðan. Við leggjum áherslu á gagnreynda nálgun og heildræna sýn á húðheilsu, næringu og lífsstíl.
+      </p>
+      <p style="font-size: 16px; line-height: 1.8; color: rgba(47,47,47,0.65); margin-bottom: 32px; text-wrap: pretty;">
+        Allt efni og ráðgjöf okkar byggir á ábyrgri miðlun upplýsinga. Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- FRÆÐSLA / GREINAR -->
+<section id="fraedsla" style="padding: 100px 40px; background: #F8F6F3;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 60px;">
+      <span style="font-family: 'Playfair Display', serif; font-size: clamp(36px, 4vw, 56px); font-weight: 500; color: #2F2F2F; margin-bottom: 16px; display: block;">Ljómi</span>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(20px, 2.5vw, 28px); font-weight: 400; color: rgba(47,47,47,0.6); margin-bottom: 16px;">Innblástur fyrir fallegri húð, betri heilsu og innihaldsríkara líf.</h2>
+    </div>
+    <!-- Category pills -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 48px;">
+      <sc-for list="{{ categories }}" as="cat" hint-placeholder-count="8">
+        <button onClick="{{ cat.onClick }}" style="padding: 10px 22px; border-radius: 100px; border: 1.5px solid {{ cat.borderColor }}; background: {{ cat.bg }}; color: {{ cat.color }}; font-size: 13px; font-weight: 500; cursor: pointer; transition: all 0.3s ease; font-family: 'Inter', sans-serif;" style-hover="border-color: #A78D7A; color: #A78D7A">{{ cat.label }}</button>
+      </sc-for>
+    </div>
+    <!-- Article cards -->
+    <!-- Featured article -->
+    <a href="yngra-utlit.html" style="background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.04); margin-bottom: 28px; display: grid; grid-template-columns: 1fr 1fr; cursor: pointer; transition: all 0.4s ease; text-decoration: none;" style-hover="transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.1)">
+      <div style="aspect-ratio: 16/10; background: linear-gradient(135deg, #DDD0C4, #A78D7A); position: relative; overflow: hidden;">
+        <sc-if value="{{ featuredImage }}" hint-placeholder-val="{{ false }}">
+          <img src="{{ featuredImage }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;" alt="">
+        </sc-if>
+        <sc-if value="{{ featuredNoImage }}" hint-placeholder-val="{{ true }}">
+          <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="4" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-dasharray="4 4"></rect><circle cx="18" cy="20" r="4" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"></circle><path d="M8 32l10-8 6 4 8-8 8 6" stroke="rgba(255,255,255,0.5)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <span style="font-size: 11px; color: rgba(255,255,255,0.6); letter-spacing: 1px; font-family: monospace;">GREINARMYND</span>
+          </div>
+        </sc-if>
+      </div>
+      <div style="padding: 40px; display: flex; flex-direction: column; justify-content: center;">
+        <div style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: rgba(167,141,122,0.1); border-radius: 100px; margin-bottom: 16px; width: fit-content;">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #A78D7A;">Ynging og útlit</span>
+        </div>
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 500; color: #2F2F2F; line-height: 1.3; margin-bottom: 16px;">Yngra útlit stuðlar að betri heilsu</h3>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.55); margin-bottom: 24px;">Hvernig getur þú stuðlað að yngra útliti á náttúrulegan hátt? Lestu um húðumhirðu, næringu og lífsstílsbreytingar sem styðja við heilbrigða og ljómandi húð.</p>
+        <span style="font-size: 14px; font-weight: 500; color: #A78D7A; display: inline-flex; align-items: center; gap: 8px; transition: gap 0.3s;" style-hover="gap: 12px">
+          Lesa meira
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </span>
+      </div>
+    </a>
+    <!-- Article grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px;">
+      <sc-for list="{{ articles }}" as="article" hint-placeholder-count="6">
+        <a href="{{ article.href }}" style="background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.4s ease; cursor: pointer; text-decoration: none; display: block;" style-hover="transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.1)">
+          <div style="aspect-ratio: 16/10; background: {{ article.bgColor }}; position: relative; overflow: hidden;">
+            <sc-if value="{{ article.image }}" hint-placeholder-val="{{ false }}">
+              <img src="{{ article.image }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;" alt="">
+            </sc-if>
+            <sc-if value="{{ article.noImage }}" hint-placeholder-val="{{ true }}">
+              <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="4" y="4" width="32" height="32" rx="4" stroke="rgba(255,255,255,0.6)" stroke-width="1" stroke-dasharray="3 3"></rect></svg>
+                <span style="font-size: 10px; color: rgba(255,255,255,0.7); letter-spacing: 1px; font-family: monospace;">GREINARMYND</span>
+              </div>
+            </sc-if>
+</div>
+          <div style="padding: 24px;">
+            <div style="font-size: 11px; color: rgba(47,47,47,0.4); margin-bottom: 10px;">{{ article.date }}</div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 500; color: #2F2F2F; line-height: 1.35; margin-bottom: 12px;">{{ article.title }}</h3>
+            <p style="font-size: 14px; line-height: 1.6; color: rgba(47,47,47,0.55); margin-bottom: 16px;">{{ article.excerpt }}</p>
+            <span style="font-size: 13px; font-weight: 500; color: #A78D7A; display: inline-flex; align-items: center; gap: 6px; transition: gap 0.3s;" style-hover="gap: 10px">
+              Lesa meira
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </span>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+    <div style="text-align: center; margin-top: 48px;">
+      <a href="blogg.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 36px; border: 1.5px solid rgba(47,47,47,0.2); border-radius: 100px; color: #2F2F2F; font-size: 14px; font-weight: 500; text-decoration: none; transition: all 0.3s ease;" style-hover="border-color: #A78D7A; color: #A78D7A">
+        Skoða allar greinar
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ÞJÓNUSTUR / RÁÐGJÖF -->
+<section id="thjonustur" style="padding: 100px 40px; background: white;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 60px;">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #A8B5A2; margin-bottom: 16px; display: block;">Ráðgjöf</span>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; color: #2F2F2F; margin-bottom: 16px;">Veldu þá þjónustu sem hentar þér</h2>
+      <p style="font-size: 16px; color: rgba(47,47,47,0.55); max-width: 520px; margin: 0 auto;">Persónuleg ráðgjöf sem miðar að þínum markmiðum og aðstæðum.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
+
+      <!-- Ljómi Ynging -->
+      <div style="background: #2F2F2F; border-radius: 20px; padding: 40px 36px; display: flex; flex-direction: column; gap: 20px; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: 16px; right: 16px; padding: 6px 14px; background: rgba(167,141,122,0.3); border-radius: 100px; font-size: 11px; font-weight: 600; color: #DDD0C4; letter-spacing: 0.5px;">Vinsælast</div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 48px; height: 48px; border-radius: 14px; background: rgba(167,141,122,0.25); display: flex; align-items: center; justify-content: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="#A78D7A" stroke-width="1.5"></circle><path d="M12 8v4l3 3" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: white;">Ljómi Ynging – Hrukkumeðferð</h3>
+            <span style="font-size: 13px; color: rgba(255,255,255,0.45);">60 mínútur</span>
+          </div>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.6);">Ítarleg einstaklingsráðgjöf þar sem farið er yfir húðheilsu, öldrun húðar, fyrirbyggjandi yngingu, hrukkur, næringu, svefn, streitu og lífsstíl. Þú færð persónulega áætlun og ráðleggingar sem miða að því að styðja við heilbrigða húð, bætta vellíðan og náttúrulegan ljóma.</p>
+        <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: space-between;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 600; color: white;">34.900 kr.</span>
+          <a href="bokun.html" style="padding: 12px 28px; background: #A78D7A; color: white; font-size: 14px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #c4a68f; transform: translateY(-1px)">Bóka</a>
+        </div>
+      </div>
+      <!-- Eftirfylgd -->
+      <div style="background: #F8F6F3; border-radius: 20px; padding: 40px 36px; display: flex; flex-direction: column; gap: 20px; transition: all 0.4s ease; border: 1.5px solid transparent;" style-hover="border-color: rgba(167,141,122,0.3); box-shadow: 0 8px 32px rgba(0,0,0,0.06)">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 48px; height: 48px; border-radius: 14px; background: rgba(168,181,162,0.2); display: flex; align-items: center; justify-content: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#A8B5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="12" cy="12" r="9" stroke="#A8B5A2" stroke-width="1.5"></circle></svg>
+          </div>
+          <div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: #2F2F2F;">Eftirfylgd</h3>
+            <span style="font-size: 13px; color: rgba(47,47,47,0.45);">30 mínútur</span>
+          </div>
+        </div>
+        <p style="font-size: 15px; line-height: 1.7; color: rgba(47,47,47,0.6);">Eftirfylgd er ætluð þeim sem hafa áður komið í Ljómi Ynging ráðgjöf. Farið er yfir framvindu, svörun við ráðleggingum og hvort þörf sé á breytingum eða frekari stuðningi. Mælt er með að bóka eftirfylgd um 10 dögum eftir Ljómi Ynging til að meta árangur, svara spurningum og uppfæra einstaklingsmiðaða áætlun eftir þörfum.</p>
+        <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: space-between;">
+          <span style="font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 600; color: #2F2F2F;">7.900 kr.</span>
+          <a href="bokun.html" style="padding: 12px 28px; background: #A78D7A; color: white; font-size: 14px; font-weight: 500; text-decoration: none; border-radius: 100px; transition: all 0.3s ease;" style-hover="background: #967c6a; transform: translateY(-1px)">Bóka</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HVERNIG FER RÁÐGJÖFIN FRAM -->
+<section style="padding: 100px 40px; background: #F8F6F3;">
+  <div style="max-width: 1000px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 60px;">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #A8B5A2; margin-bottom: 16px; display: block;">Ferlið</span>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; color: #2F2F2F;">Hvernig fer ráðgjöfin fram?</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; {{ stepsGrid }}">
+      <div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px;">
+        <div style="width: 72px; height: 72px; border-radius: 50%; background: white; box-shadow: 0 4px 16px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center;">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="6" width="20" height="18" rx="3" stroke="#A78D7A" stroke-width="1.5"></rect><path d="M4 12h20M10 4v4M18 4v4" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 13px; font-weight: 600; color: #A78D7A; letter-spacing: 1px;">01</div>
+        <h4 style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 500; color: #2F2F2F;">Bókun</h4>
+        <p style="font-size: 13px; line-height: 1.6; color: rgba(47,47,47,0.5);">Veldu þjónustu og bókaðu tíma á netinu.</p>
+      </div>
+      <div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px;">
+        <div style="width: 72px; height: 72px; border-radius: 50%; background: white; box-shadow: 0 4px 16px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center;">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M8 20c0-2 2-3 6-3s6 1 6 3" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path><circle cx="14" cy="11" r="4" stroke="#A78D7A" stroke-width="1.5"></circle></svg>
+        </div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 13px; font-weight: 600; color: #A78D7A; letter-spacing: 1px;">02</div>
+        <h4 style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 500; color: #2F2F2F;">Samtal</h4>
+        <p style="font-size: 13px; line-height: 1.6; color: rgba(47,47,47,0.5);">Við förum yfir áhyggjuefni þín og markmið.</p>
+      </div>
+      <div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px;">
+        <div style="width: 72px; height: 72px; border-radius: 50%; background: white; box-shadow: 0 4px 16px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center;">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 8h16M6 14h10M6 20h14" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round"></path><path d="M22 16l-4 4 2 2" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 13px; font-weight: 600; color: #A78D7A; letter-spacing: 1px;">03</div>
+        <h4 style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 500; color: #2F2F2F;">Ráðleggingar</h4>
+        <p style="font-size: 13px; line-height: 1.6; color: rgba(47,47,47,0.5);">Þú færð einstaklingsmiðaðar ráðleggingar.</p>
+      </div>
+      <div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px;">
+        <div style="width: 72px; height: 72px; border-radius: 50%; background: white; box-shadow: 0 4px 16px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center;">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M10 14l3 3 6-6" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="14" cy="14" r="10" stroke="#A78D7A" stroke-width="1.5"></circle></svg>
+        </div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 13px; font-weight: 600; color: #A78D7A; letter-spacing: 1px;">04</div>
+        <h4 style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 500; color: #2F2F2F;">Eftirfylgd</h4>
+        <p style="font-size: 13px; line-height: 1.6; color: rgba(47,47,47,0.5);">Við fylgjum eftir framvindunni þinni.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UMSAGNIR -->
+<section id="umsagnir" style="padding: 100px 40px; background: white;">
+  <div style="max-width: 1000px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 60px;">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #A8B5A2; margin-bottom: 16px; display: block;">Umsagnir</span>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; color: #2F2F2F;">Hvað segja viðskiptavinir okkar</h2>
+    </div>
+    <!-- Testimonial carousel -->
+    <div style="position: relative;">
+      <div style="background: #F8F6F3; border-radius: 24px; padding: 48px; text-align: center; max-width: 700px; margin: 0 auto;">
+        <!-- Stars -->
+        <div style="display: flex; justify-content: center; gap: 4px; margin-bottom: 24px;">
+          <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1z" fill="#A78D7A"></path></svg>
+          <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1z" fill="#A78D7A"></path></svg>
+          <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1z" fill="#A78D7A"></path></svg>
+          <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1z" fill="#A78D7A"></path></svg>
+          <svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 1l2.5 5.5L18 7.5l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1z" fill="#A78D7A"></path></svg>
+        </div>
+        <p style="font-family: 'Playfair Display', serif; font-size: 20px; font-style: italic; line-height: 1.7; color: #2F2F2F; margin-bottom: 28px;">{{ currentTestimonial.text }}</p>
+        <div style="font-size: 14px; font-weight: 500; color: #2F2F2F;">{{ currentTestimonial.name }}</div>
+        <div style="font-size: 13px; color: rgba(47,47,47,0.45); margin-top: 4px;">{{ currentTestimonial.role }}</div>
+      </div>
+      <!-- Dots -->
+      <div style="display: flex; justify-content: center; gap: 8px; margin-top: 28px;">
+        <sc-for list="{{ testimonialDots }}" as="dot" hint-placeholder-count="4">
+          <button onClick="{{ dot.onClick }}" style="width: {{ dot.width }}; height: 8px; border-radius: 4px; background: {{ dot.bg }}; border: none; cursor: pointer; transition: all 0.3s ease; padding: 0;"></button>
+        </sc-for>
+      </div>
+      <!-- Nav arrows -->
+      <button onClick="{{ prevTestimonial }}" style="position: absolute; left: -20px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; background: white; border: 1px solid rgba(0,0,0,0.08); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" style-hover="box-shadow: 0 4px 16px rgba(0,0,0,0.1)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 4l-4 4 4 4" stroke="#2F2F2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </button>
+      <button onClick="{{ nextTestimonial }}" style="position: absolute; right: -20px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; background: white; border: 1px solid rgba(0,0,0,0.08); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" style-hover="box-shadow: 0 4px 16px rgba(0,0,0,0.1)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="#2F2F2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section style="padding: 100px 40px; background: linear-gradient(135deg, #2F2F2F 0%, #3d3d3d 100%);">
+  <div style="max-width: 640px; margin: 0 auto; text-align: center;">
+    <div style="width: 56px; height: 56px; border-radius: 50%; background: rgba(167,141,122,0.2); display: flex; align-items: center; justify-content: center; margin: 0 auto 28px;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="#A78D7A" stroke-width="1.5"></rect><path d="M3 7l9 6 9-6" stroke="#A78D7A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(24px, 3vw, 36px); font-weight: 500; color: white; margin-bottom: 16px;">Fáðu nýjustu ráðin</h2>
+    <p style="font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.55); margin-bottom: 36px;">Fáðu nýjustu ráðin um húð, heilsu og wellness beint í tölvupóstinn.</p>
+    <div style="display: flex; gap: 12px; max-width: 460px; margin: 0 auto; {{ newsletterLayout }}">
+      <input type="email" placeholder="Tölvupóstur" value="{{ newsletterEmail }}" onInput="{{ onNewsletterInput }}" style="flex: 1; padding: 16px 20px; border-radius: 100px; border: 1px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.08); color: white; font-size: 15px; font-family: 'Inter', sans-serif; outline: none; transition: border-color 0.3s;" style-focus="border-color: #A78D7A">
+      <button onClick="{{ subscribeNewsletter }}" style="padding: 16px 32px; background: #A78D7A; color: white; font-size: 14px; font-weight: 500; border: none; border-radius: 100px; cursor: pointer; transition: all 0.3s ease; font-family: 'Inter', sans-serif; white-space: nowrap;" style-hover="background: #c4a68f">
+        {{ subscribeLabel }}
+      </button>
+    </div>
+    <sc-if value="{{ subscribeSuccess }}" hint-placeholder-val="{{ false }}">
+      <p style="font-size: 14px; color: #A8B5A2; margin-top: 16px; animation: fadeIn 0.5s ease;">Takk! Þú ert nú skráð/ur á póstlistann.</p>
+    </sc-if>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="hafdu-samband" style="padding: 80px 40px 40px; background: #2F2F2F;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; margin-bottom: 60px; {{ footerGrid }}">
+      <!-- Brand -->
+      <div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
+          <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="height: 40px; width: 40px; object-fit: contain; border-radius: 50%;" alt="Ljómi">
+          <span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: white;">LJÓMI</span>
+        </div>
+        <p style="font-size: 14px; line-height: 1.7; color: rgba(255,255,255,0.45); max-width: 280px;">Fræðsla, ráðgjöf og stuðningur fyrir heilbrigðari húð, betri líðan og aukna vellíðan.</p>
+      </div>
+      <!-- Links -->
+      <div>
+        <h4 style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 20px;">Flýtileiðir</h4>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="#um-okkur" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s;" style-hover="color: #A78D7A">Um Ljóma</a>
+          <a href="#fraedsla" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s;" style-hover="color: #A78D7A">Fræðsla</a>
+          <a href="#thjonustur" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s;" style-hover="color: #A78D7A">Ráðgjöf</a>
+          <a href="blogg.html" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s;" style-hover="color: #A78D7A">Blogg</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 20px;">Lagalegt</h4>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="personuvernd.html" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s;" style-hover="color: #A78D7A">Persónuvernd</a>
+          <a href="skilmalar.html" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s;" style-hover="color: #A78D7A">Skilmálar</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 20px;">Samfélagsmiðlar</h4>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="#" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s;" style-hover="color: #A78D7A">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1c-3.9 0-7 3.1-7 7s3.1 7 7 7 7-3.1 7-7-3.1-7-7-7zm3.5 4.5h-1.2c-.4 0-.8.5-.8.8v1.2h2l-.3 2h-1.7v5h-2v-5H6v-2h1.5V6c0-1.4.9-2.5 2.2-2.5h1.8v2z"></path></svg>
+            Facebook
+          </a>
+          <a href="#" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s;" style-hover="color: #A78D7A">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="12" height="12" rx="4"></rect><circle cx="8" cy="8" r="3" fill="#2F2F2F"></circle><circle cx="11.5" cy="4.5" r="0.8"></circle></svg>
+            Instagram
+          </a>
+          <a href="#" style="font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color 0.3s;" style-hover="color: #A78D7A">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2h4l2 3H6v7H2V2zm8 0h4l-2 3h2v7H8V5l2-3z"></path></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+      <span style="font-size: 13px; color: rgba(255,255,255,0.3);">© 2026 Ljómi – Húð og heilsa. Öll réttindi áskilin.</span>
+      <span style="font-size: 11px; color: rgba(255,255,255,0.2);">Fræðsla og ráðgjöf kemur ekki í stað læknisfræðilegrar greiningar eða meðferðar.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- AI CHAT WIDGET -->
+<div style="position: fixed; bottom: 28px; right: 28px; z-index: 999;">
+  <!-- Chat window -->
+  <sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; bottom: 72px; right: 0; width: 380px; max-width: calc(100vw - 40px); height: 520px; background: white; border-radius: 20px; box-shadow: 0 16px 48px rgba(0,0,0,0.15); display: flex; flex-direction: column; overflow: hidden; animation: fadeInUp 0.3s ease;">
+      <!-- Header -->
+      <div style="padding: 20px 24px; background: #2F2F2F; display: flex; align-items: center; gap: 12px;">
+        <img src="uploads/Screenshot 2026-07-03 at 17.47.38.png" style="width: 36px; height: 36px; border-radius: 50%; object-fit: contain;" alt="">
+        <div style="flex: 1;">
+          <div style="font-size: 14px; font-weight: 500; color: white;">Ljómi aðstoðarmaður</div>
+          <div style="font-size: 12px; color: rgba(255,255,255,0.5);">Alltaf til staðar</div>
+        </div>
+        <button onClick="{{ toggleChat }}" style="background: none; border: none; cursor: pointer; padding: 4px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M15 5L5 15M5 5l10 10" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </button>
+      </div>
+      <!-- Messages -->
+      <div style="flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 16px;">
+        <sc-for list="{{ chatMessages }}" as="msg" hint-placeholder-count="2">
+          <div style="display: flex; flex-direction: column; align-items: {{ msg.align }}; max-width: 85%; {{ msg.selfAlign }}">
+            <div style="padding: 14px 18px; border-radius: {{ msg.radius }}; background: {{ msg.bg }}; color: {{ msg.color }}; font-size: 14px; line-height: 1.6;">{{ msg.text }}</div>
+            <span style="font-size: 11px; color: rgba(47,47,47,0.35); margin-top: 4px;">{{ msg.time }}</span>
+          </div>
+        </sc-for>
+        <sc-if value="{{ chatTyping }}" hint-placeholder-val="{{ false }}">
+          <div style="display: flex; gap: 4px; padding: 14px 18px; background: #F8F6F3; border-radius: 16px 16px 16px 4px; width: fit-content;">
+            <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A; animation: pulse 1.4s ease infinite;"></div>
+            <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A; animation: pulse 1.4s ease 0.2s infinite;"></div>
+            <div style="width: 6px; height: 6px; border-radius: 50%; background: #A78D7A; animation: pulse 1.4s ease 0.4s infinite;"></div>
+          </div>
+        </sc-if>
+      </div>
+      <!-- Disclaimer -->
+      <div style="padding: 0 20px 8px;">
+        <span style="font-size: 10px; color: rgba(47,47,47,0.3); line-height: 1.4; display: block;">Upplýsingar eru almennar og koma ekki í stað greiningar heilbrigðisstarfsfólks.</span>
+      </div>
+      <!-- Input -->
+      <div style="padding: 12px 16px 16px; border-top: 1px solid rgba(0,0,0,0.06); display: flex; gap: 10px; align-items: center;">
+        <input type="text" placeholder="Skrifaðu spurninguna þína..." value="{{ chatInput }}" onInput="{{ onChatInput }}" onKeyDown="{{ onChatKeyDown }}" style="flex: 1; padding: 12px 16px; border-radius: 100px; border: 1px solid rgba(0,0,0,0.1); font-size: 14px; font-family: 'Inter', sans-serif; outline: none; background: #F8F6F3; transition: border-color 0.3s;" style-focus="border-color: #A78D7A">
+        <button onClick="{{ sendChat }}" style="width: 40px; height: 40px; border-radius: 50%; background: #A78D7A; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.3s;" style-hover="background: #967c6a">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8l12-6-4 6 4 6z" fill="white"></path></svg>
+        </button>
+      </div>
+    </div>
+  </sc-if>
+  <!-- FAB -->
+  <button onClick="{{ toggleChat }}" style="width: 60px; height: 60px; border-radius: 50%; background: #A78D7A; border: none; cursor: pointer; box-shadow: 0 4px 20px rgba(167,141,122,0.4); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;" style-hover="transform: scale(1.08); box-shadow: 0 8px 32px rgba(167,141,122,0.5)">
+    <sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="white" stroke-width="2" stroke-linecap="round"></path></svg>
+    </sc-if>
+    <sc-if value="{{ chatClosed }}" hint-placeholder-val="{{ true }}">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 12c0 5-4.5 9-9 9a9.8 9.8 0 01-4-.8L3 22l1.8-5A9 9 0 0112 3c5 0 9 4 9 9z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8 12h.01M12 12h.01M16 12h.01" stroke="white" stroke-width="2" stroke-linecap="round"></path></svg>
+    </sc-if>
+  </button>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+
+class Component extends DCLogic {
+  state = {
+    scrolled: false,
+    mobileMenuOpen: false,
+    activeCategory: 'Allt',
+    testimonialIndex: 0,
+    chatOpen: false,
+    chatInput: '',
+    chatMessages: [
+      { text: 'Hæ! Ég er Ljómi aðstoðarmaðurinn. Ég get svarað spurningum um húðumhirðu, næringu og vellíðan. Hvernig get ég aðstoðað þig?', from: 'bot', time: 'Núna' }
+    ],
+    chatTyping: false,
+    newsletterEmail: '',
+    subscribeSuccess: false,
+    windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1200
+  };
+
+  componentDidMount() {
+    if (typeof window === 'undefined') return;
+    const onScroll = () => {
+      const scrolled = window.scrollY > 40;
+      if (scrolled !== this.state.scrolled) this.setState({ scrolled });
+    };
+    const onResize = () => this.setState({ windowWidth: window.innerWidth });
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onResize);
+    this._cleanup = () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onResize);
+    };
+
+    // Auto-rotate testimonials
+    this._testimonialTimer = setInterval(() => {
+      this.setState(s => ({ testimonialIndex: (s.testimonialIndex + 1) % 4 }));
+    }, 6000);
+  }
+
+  componentWillUnmount() {
+    this._cleanup && this._cleanup();
+    clearInterval(this._testimonialTimer);
+  }
+
+  renderVals() {
+    const s = this.state;
+    const isMobile = s.windowWidth < 768;
+    const isTablet = s.windowWidth < 1024;
+
+    const allArticles = [
+      { title: '10 ráð fyrir heilbrigðari húð á veturna', excerpt: 'Kaldur veður getur þurrkað út húðina. Hér eru bestu ráðin til að vernda húðina.', category: 'Húðumhirða', image: 'uploads/pasted-1783108425832-0.png', date: '28. júní 2026', bgColor: 'linear-gradient(135deg, #DDD0C4, #e8ddd3)', href: '10-rad-fyrir-hudina.html' },
+      { title: 'Hvernig svefn hefur áhrif á húðheilsu', excerpt: 'Svefn er einn mikilvægasti þátturinn í heilbrigðri húð og almennri vellíðan.', category: 'Svefn', image: 'uploads/pasted-1783109203618-0.png', date: '25. júní 2026', bgColor: 'linear-gradient(135deg, #A8B5A2, #c4d0be)', href: 'svefn-og-hudheilsa.html' },
+      { title: 'Næringarefni sem styðja við húðina', excerpt: 'Ákveðin næringarefni og vítamín gegna lykilhlutverki í heilsu húðarinnar.', category: 'Næring', image: 'uploads/pasted-1783183751913-0.png', date: '20. júní 2026', bgColor: 'linear-gradient(135deg, #A78D7A, #c4a68f)', href: 'naeringarefni-og-hudin.html' },
+      { title: 'Streita og húðin: Hvað er tengingin?', excerpt: 'Streita getur haft veruleg áhrif á húðheilsu. Lestu um tenginguna og lausnirnar.', category: 'Streita', image: 'uploads/pasted-1783184139393-0.png', date: '15. júní 2026', bgColor: 'linear-gradient(135deg, #b8a99a, #d0c4b8)', href: 'streita-og-hudin.html' },
+      { title: 'Fæðubótarefni: Hvað virkar raunverulega?', excerpt: 'Við skoðum hvað rannsóknir segja um helstu fæðubótarefni á markaðnum.', category: 'Fæðubótarefni', image: 'uploads/pasted-1783184611414-0.png', date: '10. júní 2026', bgColor: 'linear-gradient(135deg, #A8B5A2, #8da082)', href: 'faedubotarefni.html' },
+      { title: 'Hreyfing og áhrif hennar á húðina', excerpt: 'Regluleg hreyfing bætir blóðflæði og stuðlar að heilbrigðari húð.', category: 'Hreyfing', image: 'uploads/pasted-1783185218114-0.png', date: '5. júní 2026', bgColor: 'linear-gradient(135deg, #DDD0C4, #c4b8a8)', href: 'hreyfing-og-hudin.html' },
+      { title: 'Andleg heilsa og húðin: Hvernig hugurinn hefur áhrif', excerpt: 'Andleg vellíðan og húðheilsa eru nátengd. Lestu um hvernig hugurinn endurspeglast í húðinni.', category: 'Heilsuefling', image: 'uploads/pasted-1783186726258-0.png', date: '1. júní 2026', bgColor: 'linear-gradient(135deg, #A8B5A2, #8da082)', href: 'andleg-heilsa-og-hudin.html' },
+      { title: 'Ferðalög og húðumhirða: Ráð fyrir á ferðinni', excerpt: 'Ferðalög geta haft áhrif á húðina. Hér eru bestu ráðin til að vernda húðina á ferðalögum.', category: 'Heilsuefling', image: 'uploads/pasted-1783192376796-0.png', date: '28. maí 2026', bgColor: 'linear-gradient(135deg, #DDD0C4, #c4b8a8)', href: 'ferdalog-og-hudumhirda.html' },
+      { title: 'Lífsstíll og húðheilsa: Heildræn nálgun', excerpt: 'Lífsstíll, mataræði og dagleg umhirða hafa mikil áhrif á heilsu og útlit húðarinnar.', category: 'Heilsuefling', image: 'uploads/pasted-1783265355679-0.png', date: '22. maí 2026', bgColor: 'linear-gradient(135deg, #b8a99a, #d0c4b8)', href: 'lifsstill-og-hudheilsa.html' }
+    ];
+
+    const categoryList = ['Allt', 'Húðumhirða', 'Svefn', 'Næring', 'Fæðubótarefni', 'Streita', 'Hreyfing', 'Heilsuefling'];
+    const categories = categoryList.map(label => ({
+      label,
+      bg: s.activeCategory === label ? '#A78D7A' : 'transparent',
+      color: s.activeCategory === label ? 'white' : 'rgba(47,47,47,0.6)',
+      borderColor: s.activeCategory === label ? '#A78D7A' : 'rgba(47,47,47,0.15)',
+      onClick: () => this.setState({ activeCategory: label })
+    }));
+
+    const withFlags = allArticles.map(a => ({ ...a, noImage: !a.image }));
+    const filteredArticles = s.activeCategory === 'Allt' ? withFlags : withFlags.filter(a => a.category === s.activeCategory);
+
+    const testimonials = [
+      { text: '„Ráðgjöfin hjá Ljóma breytti lífi mínu. Ég fékk persónulegar ráðleggingar sem skiluðu mér raunverulegum árangri."', name: 'Guðrún Ólafsdóttir', role: 'Viðskiptavinur' },
+      { text: '„Frábær fræðsla og fagleg nálgun. Ég mæli eindregið með Ljóma fyrir alla sem vilja bæta húðheilsu sína."', name: 'Jón Sigurðsson', role: 'Viðskiptavinur' },
+      { text: '„Eftir ráðgjöf hjá Ljóma tók ég stórt skref í átt að betri heilsu. Vandað og traust ferli frá upphafi til enda."', name: 'Anna Kristjánsdóttir', role: 'Viðskiptavinur' },
+      { text: '„Ljómi veitti mér þá þekkingu sem ég þurfti til að skilja húðina mína betur og taka betri ákvarðanir."', name: 'Helgi Björnsson', role: 'Viðskiptavinur' }
+    ];
+
+    const currentTestimonial = testimonials[s.testimonialIndex];
+
+    const testimonialDots = testimonials.map((_, i) => ({
+      bg: i === s.testimonialIndex ? '#A78D7A' : 'rgba(167,141,122,0.25)',
+      width: i === s.testimonialIndex ? '24px' : '8px',
+      onClick: () => this.setState({ testimonialIndex: i })
+    }));
+
+    const chatMessages = s.chatMessages.map(msg => ({
+      text: msg.text,
+      time: msg.time,
+      align: msg.from === 'bot' ? 'flex-start' : 'flex-end',
+      selfAlign: msg.from === 'bot' ? 'align-self: flex-start' : 'align-self: flex-end',
+      bg: msg.from === 'bot' ? '#F8F6F3' : '#A78D7A',
+      color: msg.from === 'bot' ? '#2F2F2F' : 'white',
+      radius: msg.from === 'bot' ? '16px 16px 16px 4px' : '16px 16px 4px 16px'
+    }));
+
+    // AI responses
+    const aiResponses = {
+      default: 'Takk fyrir spurninguna! Ég mæli með að lesa fræðslugreinarnar okkar eða bóka ráðgjöf hjá Ljóma til að fá persónulegar ráðleggingar. Athugaðu að upplýsingar mínar eru almennar og koma ekki í stað ráðgjafar heilbrigðisstarfsfólks.',
+      húð: 'Góð húðumhirða byrjar á grundvallaratriðum: mildur hreinsi, rakakrem og sólarvörn. Mæli með greininni okkar „10 ráð fyrir heilbrigðari húð". Mundu þó að persónuleg ráðgjöf skilar bestum árangri – viltu bóka tíma?',
+      svefn: 'Svefn er einn mikilvægasti þátturinn í heilsu húðarinnar og almennri vellíðan. Við mælum með 7-9 klukkustunda svefni á nóttu. Lestu greinina okkar „Hvernig svefn hefur áhrif á húðheilsu" til að fá nánari upplýsingar.',
+      næring: 'Næring gegnir stóru hlutverki í húðheilsu. Omega-3 fitusýrur, C-vítamín og sink eru meðal mikilvægra næringarefna. Lestu fræðslugreinina okkar um næringarefni sem styðja við húðina.',
+      bóka: 'Frábært! Þú getur bókað ráðgjöf beint á síðunni okkar. Við bjóðum upp á Ljómi Ynging (60 mín.) og Eftirfylgd (30 mín.). Smelltu á „Bóka ráðgjöf" hnappinn til að finna tíma sem hentar þér.'
+    };
+
+    const getAIResponse = (input) => {
+      const lower = input.toLowerCase();
+      if (lower.includes('húð') || lower.includes('skin')) return aiResponses.húð;
+      if (lower.includes('svefn') || lower.includes('sleep')) return aiResponses.svefn;
+      if (lower.includes('næring') || lower.includes('matur') || lower.includes('fæð')) return aiResponses.næring;
+      if (lower.includes('bók') || lower.includes('tím') || lower.includes('ráðgjöf')) return aiResponses.bóka;
+      return aiResponses.default;
+    };
+
+    const sendChat = () => {
+      const text = s.chatInput.trim();
+      if (!text) return;
+      const now = new Date();
+      const timeStr = `${now.getHours().toString().padStart(2, '0')}:${now.getMinutes().toString().padStart(2, '0')}`;
+      const newMessages = [...s.chatMessages, { text, from: 'user', time: timeStr }];
+      this.setState({ chatMessages: newMessages, chatInput: '', chatTyping: true });
+      setTimeout(() => {
+        const response = getAIResponse(text);
+        this.setState(prev => ({
+          chatMessages: [...prev.chatMessages, { text: response, from: 'bot', time: timeStr }],
+          chatTyping: false
+        }));
+      }, 1200);
+    };
+
+    const navBg = s.scrolled ? 'rgba(248,246,243,0.95)' : 'rgba(248,246,243,0)';
+    const navShadow = s.scrolled ? '0 1px 12px rgba(0,0,0,0.06)' : 'none';
+    const navBackdrop = s.scrolled ? 'blur(20px)' : 'none';
+
+    return {
+      navHeight: s.scrolled ? '64px' : '80px',
+      scrollToTop: () => window.scrollTo({ top: 0, behavior: 'smooth' }),
+      hideOnMobile: isMobile ? 'display: none' : '',
+      showOnMobile: isMobile ? 'display: flex' : '',
+      mobileMenuOpen: s.mobileMenuOpen,
+      mobileMenuClosed: !s.mobileMenuOpen,
+      toggleMobileMenu: () => this.setState(p => ({ mobileMenuOpen: !p.mobileMenuOpen })),
+      closeMobileMenu: () => this.setState({ mobileMenuOpen: false }),
+      heroLayout: isTablet ? 'flex-direction: column; gap: 40px' : '',
+      heroImageHide: isMobile ? '' : '',
+      pillarsGrid: isMobile ? 'grid-template-columns: repeat(2, 1fr)' : isTablet ? 'grid-template-columns: repeat(3, 1fr)' : '',
+      aboutGrid: isTablet ? 'grid-template-columns: 1fr; gap: 40px' : '',
+      stepsGrid: isMobile ? 'grid-template-columns: 1fr 1fr; gap: 24px' : isTablet ? 'grid-template-columns: repeat(2, 1fr)' : '',
+      footerGrid: isMobile ? 'grid-template-columns: 1fr; gap: 32px' : isTablet ? 'grid-template-columns: 1fr 1fr; gap: 40px' : '',
+      newsletterLayout: isMobile ? 'flex-direction: column' : '',
+      categories,
+      articles: filteredArticles,
+      currentTestimonial,
+      testimonialDots,
+      prevTestimonial: () => this.setState(p => ({ testimonialIndex: (p.testimonialIndex - 1 + 4) % 4 })),
+      nextTestimonial: () => this.setState(p => ({ testimonialIndex: (p.testimonialIndex + 1) % 4 })),
+      chatOpen: s.chatOpen,
+      chatClosed: !s.chatOpen,
+      toggleChat: () => this.setState(p => ({ chatOpen: !p.chatOpen })),
+      chatMessages,
+      chatTyping: s.chatTyping,
+      chatInput: s.chatInput,
+      onChatInput: (e) => this.setState({ chatInput: e.target.value }),
+      onChatKeyDown: (e) => { if (e.key === 'Enter') sendChat(); },
+      sendChat,
+      newsletterEmail: s.newsletterEmail,
+      onNewsletterInput: (e) => this.setState({ newsletterEmail: e.target.value }),
+      subscribeNewsletter: () => {
+        if (s.newsletterEmail.includes('@')) {
+          this.setState({ subscribeSuccess: true, newsletterEmail: '' });
+          setTimeout(() => this.setState({ subscribeSuccess: false }), 4000);
+        }
+      },
+      subscribeLabel: s.subscribeSuccess ? '✓ Skráð!' : 'Skrá mig',
+      featuredImage: 'uploads/pasted-1783191846781-0.png',
+      featuredNoImage: false,
+      subscribeSuccess: s.subscribeSuccess,
+      navBg: s.scrolled ? 'rgba(248,246,243,0.95)' : 'rgba(248,246,243,0)',
+      navShadow: s.scrolled ? '0 1px 12px rgba(0,0,0,0.06)' : 'none',
+      navBackdrop: s.scrolled ? 'blur(20px)' : 'none'
+    };
+  }
+}
+
+</script>
+</body>
+</html>
